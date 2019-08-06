@@ -21,7 +21,10 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * Block system settings & configuration
 * Setting up a melee weapon
 * Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
-* Setting up a battery base weapon
+* Setting up a battery base weapon<br><br>
+* `SCK`: [Official User Guide to the SWEP Construction Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=153130501)
+* `SCK`: Adding models to first person/third person
+* `SCK`: Adding ammo counters to your weapon models
 
 **Hardcoded Controls**<br>
 `mouse1`: primary attack<br>
