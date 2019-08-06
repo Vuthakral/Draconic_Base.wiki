@@ -13,7 +13,7 @@ If you came here looking for a tutorial on how to create a basic SWEP using this
 
 Here is a list of common pages & tutorials to get people started or familiar with my base:<br>
 * Setting up a basic gun
-* The differences in LoadAfterShot, LoadAfterReloadEmpty, and ManualReload settings
+* [The differences in LoadAfterShot, LoadAfterReloadEmpty, and ManualReload settings](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
 * *Proper* recoil/kick/etc
 * Custom sounds
 * Custom scope overlay
