@@ -1,11 +1,34 @@
 # **Yeet**
 
-Welcome to the wiki for the SWEP base made by someone who has no clue what they're doing
+Welcome to the wiki for the Draconic SWEP Base, a base made by someone who has no clue what they're doing<br>
 (no that is not a joke)
 
 # **Draconic SWEP Base**
 
 Looking for help with using my SWEP base? The wiki here will contain information on how to do certain things on my SWEP base, and how to utilize its features. 
 
-If you are looking to request features or etc, please submit it to the github as an issue, and I will flag it as a feature request.
+If you are looking to request features or etc, please submit it to this github project as an issue, and I will flag it as a feature request.
 
+If you came here looking for a tutorial on how to create a basic SWEP using this base, or [add support to your model(s)](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Animation-Activity-Events) to work with this SWEP base, then you've come to the right place.
+
+Here is a list of common pages & tutorials to get people started or familiar with my base:<br>
+* Setting up a basic gun
+* The differences in LoadAfterShot, LoadAfterReloadEmpty, and ManualReload settings
+* *Proper* recoil/kick/etc
+* Custom sounds
+* Custom scope overlay
+* Setting up a melee attack on a gun
+* Block system settings & configuration
+* Setting up a melee weapon
+* Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
+* Setting up a battery base weapon
+
+**Hardcoded Controls**<br>
+`mouse1`: primary attack<br>
+`mouse2`: secondary attack/ironsights or scope<br>
+`reload key`: reload primary<br>
+`sprint key + reload key`: reload secondary<br>
+
+Do you have a problem or require help that *isn't* on this wiki?<br>
+Then you can ~~annoy me~~ join Draconic's Discord and ask me directly for help here:
+> [https://discord.gg/6Y7WXrX](https://discord.gg/6Y7WXrX)
