@@ -18,7 +18,7 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * Custom sounds
 * Custom scope overlay
 * Setting up a melee attack on a gun
-* Block system settings & configuration
+* ~~Block system settings & configuration~~ broken ashfjashgajkg
 * Setting up a melee weapon
 * Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
 * Setting up a battery base weapon<br><br>
