@@ -31,6 +31,7 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 `mouse2`: secondary attack/ironsights or scope<br>
 `reload key`: reload primary<br>
 `sprint key + reload key`: reload secondary<br>
+`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)
 
 Do you have a problem or require help that *isn't* on this wiki?<br>
 Then you can ~~annoy me~~ join Draconic's Discord and ask me directly for help here:
