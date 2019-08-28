@@ -8,11 +8,8 @@ This page contains a list of the hardcoded animation activities in the swep base
 * Called by gun & battery base for secondary attacks, if sights disabled.
 
 **ACT_VM_RELOAD**
-* Called by gun & battery base for primary clip reload
+* Called by gun & battery base for reload/venting animations.
 * Called for the looping reload animation in the manual reload functions
-
-**ACT_VM_PULLPIN**
-* Called by gun & battery base to be used for secondary clip reload
 
 **ACT_VM_FIDGET**
 * Called by any Draconic SWEP for inspect animations.
