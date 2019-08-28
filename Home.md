@@ -17,7 +17,7 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * [Custom sounds](https://wiki.garrysmod.com/page/sound/Add)
 * [Setting up a melee attack on a gun](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Adding-a-Melee-Attack-To-Your-Guns.)
 * ~~Block system settings & configuration~~ broken ashfjashgajkg
-* Setting up a melee weapon
+* [Setting up a melee weapon](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Melee-Base-Template)
 * Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
 * Setting up a battery base weapon<br><br>
 * `SCK`: [Official User Guide to the SWEP Construction Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=153130501)
