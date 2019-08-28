@@ -1,7 +1,7 @@
 # Ammunition Loading Animations
 
 **LoadAfterShot**<br>
-This will cause the weapon to play a manual cycle animation (called via viewmodel event ACT_SHOTGUN_PUMP) after ever shot made. This will make the gun unable to fire until this has been performed.
+This will cause the weapon to play a manual cycle animation (called via viewmodel event ACT_SHOTGUN_PUMP) after every shot made. This will make the gun unable to fire until this has been performed.
 
 **LoadAfterReloadEmpty**<br>
 If set to true, when firing off the last shot in your weapon's primary clip it will prevent the last shot from doing a LoadAfterShot animation, and instead play the animation after the weapon has been reloaded, to cycle out the empty round/shell/etc and cycle in the new ammunition.<br>
