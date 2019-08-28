@@ -127,7 +127,7 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 ### Models
 * SWEP.ViewmodelFOV // The field of view of the viewmodel. Source displays your current weapon on a unique FOV.
-* SWEP.ViewmodelFOV // The setting which will flip your viewmodel from left -> right or right -> left.
+* SWEP.ViewModelFlip // The setting which will flip your viewmodel from left -> right or right -> left.
 * SWEP.UseHands // The setting to tell the weapon whether or not it should use Garry's Mod's c_hands system
 * SWEP.ViewModel // The setting to define what model to use for the first person model of your weapon
 * SWEP.WorldModel // The setting to define what model to use for the third person model of your weapon
