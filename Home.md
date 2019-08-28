@@ -12,26 +12,34 @@ If you are looking to request features or etc, please submit it to this github p
 If you came here looking for a tutorial on how to create a basic SWEP using this base, or [add support to your model(s)](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Animation-Activity-Events) to work with this SWEP base, then you've come to the right place.
 
 Here is a list of common pages & tutorials to get people started or familiar with my base:<br>
-* Setting up a basic gun
+* [Setting up a basic gun](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Gun-Base-Template)
 * [The differences in LoadAfterShot, LoadAfterReloadEmpty, and ManualReload settings](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
-* *Proper* recoil/kick/etc
-* Custom sounds
-* Custom scope overlay
+* [Custom sounds](https://wiki.garrysmod.com/page/sound/Add)
 * Setting up a melee attack on a gun
 * ~~Block system settings & configuration~~ broken ashfjashgajkg
 * Setting up a melee weapon
 * Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
 * Setting up a battery base weapon<br><br>
 * `SCK`: [Official User Guide to the SWEP Construction Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=153130501)
-* `SCK`: Adding models to first person/third person
 * `SCK`: Adding ammo counters to your weapon models
 
-**Hardcoded Controls**<br>
+## **Hardcoded Controls**<br>
+### Guns
 `mouse1`: primary attack<br>
 `mouse2`: secondary attack/ironsights or scope<br>
-`reload key`: reload primary<br>
+`reload key`: reload primary / vent heat (battery base)<br>
 `sprint key + reload key`: reload secondary<br>
-`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)
+`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
+`walk key + reload key`: sound taunt
+
+### Melee
+`mouse1`: primary attack<br>
+`mouse2`: secondary attack<br>
+`use key + mouse 1`: lunge attack (if target is mouse-over.)<br>
+`reload key`: sound taunt<br>
+`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
+
+_____
 
 Do you have a problem or require help that *isn't* on this wiki?<br>
 Then you can ~~annoy me~~ join Draconic's Discord and ask me directly for help here:
