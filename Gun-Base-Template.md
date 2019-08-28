@@ -55,6 +55,7 @@ SWEP.Primary.Automatic		= true
 SWEP.Primary.RPM			= 630
 SWEP.Primary.ClipSize		= 35
 SWEP.Primary.DefaultClip	= 35
+SWEP.Primary.DropMagReload	= false
 SWEP.Primary.APS			= 1
 SWEP.Primary.Tracer			= 1 
 SWEP.Primary.ReloadHoldType	= "smg"
@@ -85,6 +86,7 @@ SWEP.Secondary.Automatic		= false
 SWEP.Secondary.RPM				= 444
 SWEP.Secondary.ClipSize			= 1
 SWEP.Secondary.DefaultClip		= 1
+SWEP.Secondary.DropMagReload	= false
 SWEP.Secondary.APS				= 1
 SWEP.Secondary.ReloadAct		= ACT_VM_RELOAD
 SWEP.Secondary.Tracer			= 0
@@ -151,6 +153,7 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Primary.RPM // The rounds per minute of the weapon
 * SWEP.Primary.ClipSize // How large every magazine is
 * SWEP.Primary.DefaultClip // How much ammo the gun comes pre-loaded with when created
+* SWEP.Primary.DropMagReload // Whether or not the weapon should drop the currently loaded magazine's ammo upon being reloaded. AKA if you have 22/30 rounds and you reload, if this is set to true you lose those 22 rounds. If set to false, you only lose the 8 rounds already shot.
 * SWEP.Primary.APS // How much ammo is consumed per shot
 * SWEP.Primary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
 * SWEP.Primary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
@@ -181,7 +184,8 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Secondary.Automatic // Whether the weapon is automatic or not
 * SWEP.Secondary.RPM // The rounds per minute of the weapon
 * SWEP.Secondary.ClipSize // How large every magazine is
-* SWEP.Secondary.DefaultClip // How much ammo the gun comes pre-loaded with when created
+* SWEP.Secondary.DefaultClip // How much ammo the gun comes pre-loaded with when created.
+* SWEP.Secondary.DropMagReload // Whether or not the weapon should drop the currently loaded magazine's ammo upon being reloaded. AKA if you have 22/30 rounds and you reload, if this is set to true you lose those 22 rounds. If set to false, you only lose the 8 rounds already shot.
 * SWEP.Secondary.APS // How much ammo is consumed per shot
 * SWEP.Secondary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
 * SWEP.Secondary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
