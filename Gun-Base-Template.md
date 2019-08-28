@@ -61,6 +61,10 @@ SWEP.Primary.ReloadHoldType	= "smg"
 SWEP.Primary.Sound = Sound("weapon_galil.Single")
 SWEP.Primary.NPCSound = nil
 
+SWEP.Primary.Projectile			 = nil
+SWEP.Primary.ProjSpeed			 = 1250
+SWEP.Primary.ProjInheritVelocity = false
+
 SWEP.Secondary.Ironsights	= true
 SWEP.Secondary.Scoped		= false
 SWEP.Secondary.ScopeMat		= "overlays/draconic_scope"
@@ -87,7 +91,7 @@ SWEP.Secondary.Tracer			= 0
 SWEP.Secondary.ReloadHoldType	= "pistol"
 SWEP.Secondary.Sound = Sound("npc_combine.GrenadeLaunch")
 
-SWEP.Secondary.Projectile			 = "nil"
+SWEP.Secondary.Projectile			 = nil
 SWEP.Secondary.ProjSpeed			 = 1250
 SWEP.Secondary.ProjInheritVelocity = false
 
