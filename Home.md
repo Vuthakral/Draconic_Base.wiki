@@ -15,7 +15,7 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * [Setting up a basic gun](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Gun-Base-Template)
 * [The differences in LoadAfterShot, LoadAfterReloadEmpty, and ManualReload settings](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
 * [Custom sounds](https://wiki.garrysmod.com/page/sound/Add)
-* Setting up a melee attack on a gun
+* [Setting up a melee attack on a gun](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Adding-a-Melee-Attack-To-Your-Guns.)
 * ~~Block system settings & configuration~~ broken ashfjashgajkg
 * Setting up a melee weapon
 * Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc
