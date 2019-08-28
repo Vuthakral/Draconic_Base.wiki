@@ -101,42 +101,47 @@ _____
 
 This is the part of the page that tells you what every setting on this hunk of code does:
 
-* SWEP.Base is what defines which base to use for your weapon.
-* SWEP.Gun is an identifier for your weapon. Currently unused but will be used in the future. Please identify your guns with the name.
-* SWEP.Holdtype is the standing holdtype of your weapon.
+### Definitions
+* SWEP.Base // What defines which base to use for your weapon.
+* SWEP.Gun // An identifier for your weapon. Currently unused but will be used in the future. Please identify your guns with the name.
+* SWEP.Holdtype // The standing holdtype of your weapon. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.CrouchHoldtype ^^^
-* SWEP.IdleSequence is the idle animation of your weapon's viewmodel. This is used for idle/walking animations.
+* SWEP.IdleSequence // The idle animation of your weapon's viewmodel. This is used for idle/walking animations.
 * SWEP.WalkSequence ^^^
-* SWEP.Category is the category in the spawnmenu in which your weapon will appear.
-* SWEP.PrintName is the name that will appear on the HUD for your weapon.
-* SWEP.Author is the name that will appear under the name/icon in the weapon select menu.
-* SWEP.Contact ^^^
-* SWEP.Purpose ^^^
-* SWEP.Instructions ^^^
-* SWEP.Spawnable is the setting that must be set to true for your weapon to appear in the spawnmenu.
-* SWEP.AdminSpawnable is a setting that, if set to true, will make it so only admins can spawn your weapon.
-* SWEP.Slot is the inventory slot which hte weapon will be categories into. It starts from 0. Slot 0 is your "1" key ingame.
-* SWEP.SlotPos is how far down in the slot your weapon will be placed. Again, 0 is the start.
-* SWEP.ViewmodelFOV is the field of view of the viewmodel. Source displays your current weapon on a unique FOV.
-* SWEP.ViewmodelFOV is the setting which will flip your viewmodel from left -> right or right -> left.
-* SWEP.UseHands is the setting to tell the weapon whether or not it should use Garry's Mod's c_hands system
-* SWEP.ViewModel is the setting to define what model to use for the first person model of your weapon
-* SWEP.WorldModel is the setting to define what model to use for the third person model of your weapon
-* SWEP.VMPos is the offset position of your SWEP.
-* SWEP.VMAng ^ but for angles
-* SWEP.IronSightsPos is the setting to set the position for your weapon's ironsights
-* SWEP.IronSightsAng ^ but for angles
-* SWEP.SS is the sway scale built into source. Defaulted to 1. Sway is the movement when you move your character's vision around.
-* SWEP.BS is the bob scale built into source. Defaulted to 1. Bob is the movement when you move your character around in the world.
-* SWEP.Primary.NumShots is the number of bullets the weapon will fire every shot
-* SWEP.Primary.Spread The amount of spread a weapon has. This isn't really in any form of measurable unit.
-* SWEP.Primary.SpreadDiv The amount the spread is divided by. It goes through more math than just this behind the scenes.
-* SWEP.Primary.Kick The amount of visual screen kick the weapon gives every time it firs.
-* SWEP.Primary.RecoilUp The amount of aim offset the weapon gives upward every time it fires.
-* SWEP.Primary.RecoilDown	The amount of aim offset the weapon gives downward every time it fires.
-* SWEP.Primary.RecoilHoriz The amount of aim offset the weapon gives to the left & right every time it fires.
-* SWEP.Primary.Force The amount of physics force applied to an object hit by a bullet.
-* SWEP.Primary.Damage The amount of damage a bullet deals.
+* SWEP.Category // The category in the spawnmenu in which your weapon will appear.
+* SWEP.PrintName // The name that will appear on the HUD for your weapon.
+* SWEP.Author // The name that will appear under the name/icon in the weapon select menu.
+* SWEP.Contact // ^^^
+* SWEP.Purpose // ^^^
+* SWEP.Instructions // ^^^
+* SWEP.Spawnable // The setting that must be set to true for your weapon to appear in the spawnmenu.
+* SWEP.AdminSpawnable // A setting that, if set to true, will make it so only admins can spawn your weapon.
+* SWEP.Slot // The inventory slot which hte weapon will be categories into. It starts from 0. Slot 0 is your "1" key ingame.
+* SWEP.SlotPos // How far down in the slot your weapon will be placed. Again, 0 is the start.
+
+### Models
+* SWEP.ViewmodelFOV // The field of view of the viewmodel. Source displays your current weapon on a unique FOV.
+* SWEP.ViewmodelFOV // The setting which will flip your viewmodel from left -> right or right -> left.
+* SWEP.UseHands // The setting to tell the weapon whether or not it should use Garry's Mod's c_hands system
+* SWEP.ViewModel // The setting to define what model to use for the first person model of your weapon
+* SWEP.WorldModel // The setting to define what model to use for the third person model of your weapon
+* SWEP.VMPos // The offset position of your SWEP.
+* SWEP.VMAng // ^ but for angles
+* SWEP.IronSightsPos // The setting to set the position for your weapon's ironsights
+* SWEP.IronSightsAng // ^ but for angles
+* SWEP.SS // The sway scale built into source. Defaulted to 1. Sway is the movement when you move your character's vision around.
+* SWEP.BS // The bob scale built into source. Defaulted to 1. Bob is the movement when you move your character around in the world.
+
+### Primary Attack
+* SWEP.Primary.NumShots // The number of bullets the weapon will fire every shot
+* SWEP.Primary.Spread // The amount of spread a weapon has. This isn't really in any form of measurable unit.
+* SWEP.Primary.SpreadDiv // The amount the spread is divided by. It goes through more math than just this behind the scenes.
+* SWEP.Primary.Kick // The amount of visual screen kick the weapon gives every time it firs.
+* SWEP.Primary.RecoilUp // The amount of aim offset the weapon gives upward every time it fires.
+* SWEP.Primary.RecoilDown // The amount of aim offset the weapon gives downward every time it fires.
+* SWEP.Primary.RecoilHoriz // The amount of aim offset the weapon gives to the left & right every time it fires.
+* SWEP.Primary.Force // The amount of physics force applied to an object hit by a bullet.
+* SWEP.Primary.Damage // The amount of damage a bullet deals.
 * SWEP.Primary.Ammo // The ammo type the weapon's primary fire uses.
 * SWEP.Primary.Automatic // Whether the weapon is automatic or not
 * SWEP.Primary.RPM // The rounds per minute of the weapon
@@ -144,21 +149,46 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Primary.DefaultClip // How much ammo the gun comes pre-loaded with when created
 * SWEP.Primary.APS // How much ammo is consumed per shot
 * SWEP.Primary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
-* SWEP.Primary.ReloadHoldType // Holdtype that is used when the reload is called
+* SWEP.Primary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.Primary.Sound // Weapon's firing sound
-* SWEP.Primary.NPCSound // Firing sound used when an NPC has this weapon
+* SWEP.Primary.NPCSound // Firing sound used when an NPC has this weapon. If set to nil, will default to SWEP.Primary.Sound
+* SWEP.Primary.Projectile // Entity to fire, if set to nil fires bullet(s) instead.
+* SWEP.Primary.ProjSpeed // Speed at which to fire the entity.
+* SWEP.Primary.ProjInheritVelocity // Whether the entity inherits velocity from the player or not
+
+### Ironsights / Scope Overlays
 * SWEP.Secondary.Ironsights // Whether the weapon uses ironsights as a secondary function or not
 * SWEP.Secondary.Scoped // Whether the weapon uses a scope overlay or not
 * SWEP.Secondary.ScopeMat // Material to use for a scope (this system will be overhauled in the future.)
 * SWEP.Secondary.SightsSuppressAnim // Prevents firing animations while sights are down
 * SWEP.Secondary.IronFOV // FOV the player's view is transitioned into.
 
-* SWEP.Secondary.Projectile // Entity to fire
+### Secondary Attack
+* SWEP.Secondary.NumShots is the number of bullets the weapon will fire every shot
+* SWEP.Secondary.Spread The amount of spread a weapon has. This isn't really in any form of measurable unit.
+* SWEP.Secondary.SpreadDiv The amount the spread is divided by. It goes through more math than just this behind the scenes.
+* SWEP.Secondary.Kick The amount of visual screen kick the weapon gives every time it firs.
+* SWEP.Secondary.RecoilUp The amount of aim offset the weapon gives upward every time it fires.
+* SWEP.Secondary.RecoilDown	The amount of aim offset the weapon gives downward every time it fires.
+* SWEP.Secondary.RecoilHoriz The amount of aim offset the weapon gives to the left & right every time it fires.
+* SWEP.Secondary.Force The amount of physics force applied to an object hit by a bullet.
+* SWEP.Secondary.Damage The amount of damage a bullet deals.
+* SWEP.Secondary.Ammo // The ammo type the weapon's secondary fire uses.
+* SWEP.Secondary.Automatic // Whether the weapon is automatic or not
+* SWEP.Secondary.RPM // The rounds per minute of the weapon
+* SWEP.Secondary.ClipSize // How large every magazine is
+* SWEP.Secondary.DefaultClip // How much ammo the gun comes pre-loaded with when created
+* SWEP.Secondary.APS // How much ammo is consumed per shot
+* SWEP.Secondary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
+* SWEP.Secondary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
+* SWEP.Secondary.Sound // Weapon's firing sound
+* SWEP.Secondary.NPCSound // Firing sound used when an NPC has this weapon. If set to nil, will default to SWEP.Secondary.Sound
+* SWEP.Secondary.Projectile // Entity to fire, if set to nil fires bullet(s) instead.
 * SWEP.Secondary.ProjSpeed // Speed at which to fire the entity
 * SWEP.Secondary.ProjInheritVelocity // Whether the entity inherits velocity from the player or not
 
-## NPC Settings
+###  NPC Settings
 
-* SWEP.Weight // In an upcoming Garry's Mod update, NPCs will be able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the Half-Life 2 Weapon Weights page for a list of relative weight numbers. 
+* SWEP.Weight // In an upcoming Garry's Mod update, NPCs will be able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the [Half-Life: 2 Weapon Weights page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Half-Life-2-Weapon-Weights) for a list of relative weight numbers. 
 * SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire. This also includes the first shot, so if this value is set to 2, they will fire off three shots in a burst.
 * SWEP.JackalSniper // Added honestly just for a joke. This setting makes it so that NPCs wielding this weapon will always aim for and will always (99% of the time) hit their target with a perfect headshot.
