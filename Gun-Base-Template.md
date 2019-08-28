@@ -91,6 +91,7 @@ SWEP.Secondary.Projectile			 = "nil"
 SWEP.Secondary.ProjSpeed			 = 1250
 SWEP.Secondary.ProjInheritVelocity = false
 
+SWEP.Weight = 1
 SWEP.NPCBurstShots = 2
 SWEP.JackalSniper = false
 ```
@@ -158,5 +159,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 ## NPC Settings
 
+* SWEP.Weight // In an upcoming Garry's Mod update, NPCs will be able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the Half-Life 2 Weapon Weights page for a list of relative weight numbers. 
 * SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire. This also includes the first shot, so if this value is set to 2, they will fire off three shots in a burst.
 * SWEP.JackalSniper // Added honestly just for a joke. This setting makes it so that NPCs wielding this weapon will always aim for and will always (99% of the time) hit their target with a perfect headshot.
