@@ -6,7 +6,6 @@ _____
 ## Clean paste:
 ```
 SWEP.Primary.CanMelee		= true
-SWEP.Primary.MeleeKeyInput	= IN_USE
 SWEP.Primary.MeleeSwingSound	= Sound( "" )
 SWEP.Primary.MeleeHitSoundWorld = Sound( "" )
 SWEP.Primary.MeleeHitSoundFlesh = Sound( "" )
@@ -28,7 +27,6 @@ ______
 ## Melee Settings
 
 * SWEP.Primary.CanMelee // Enables melee ability if set to true
-* SWEP.Primary.MeleeKeyInput // The IN_ enumeration to use to detect a melee attack. To perform a melee attack this defined key must be held, and then mouse 1 be pressed. [https://wiki.garrysmod.com/page/Enums/IN](https://wiki.garrysmod.com/page/Enums/IN)
 * SWEP.Primary.MeleeSwingSound // Melee sound
 * SWEP.Primary.MeleeHitSoundWorld // Sound to play if the melee impacts with the world, on top of the default material impact.
 * SWEP.Primary.MeleeHitSoundFlesh // Sound to play if the melee impacts a player or NPC
