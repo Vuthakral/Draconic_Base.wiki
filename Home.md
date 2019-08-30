@@ -28,6 +28,7 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 ### Guns
 `mouse1`: primary attack<br>
 `mouse2`: secondary attack/ironsights or scope<br>
+`use key + mouse1`: melee attack (on weapons that support it.)
 `reload key`: reload primary / vent heat (battery base)<br>
 `sprint key + reload key`: reload secondary<br>
 `use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
