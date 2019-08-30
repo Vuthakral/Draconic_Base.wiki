@@ -46,17 +46,25 @@ SWEP.BS = 1
 
 SWEP.DisperseHeatPassively = true
 SWEP.CanOverheat			= true
-SWEP.CanVent				= false
+SWEP.CanVent				= true
 SWEP.LowerRPMWithHeat		= true
 SWEP.DoOverheatDamage		= true
+SWEP.DoOverheatAnimation	= false
+SWEP.DoVentingAnimation		= false
+SWEP.DoOverheatSound		= true
+SWEP.DoVentingSound			= true
+SWEP.OverheatSound			= Sound("draconic.OverheatGeneric")
+SWEP.VentingSound			= Sound("draconic.VentGeneric")
+SWEP.VentingStartSound		= Sound("draconic.VentOpenGeneric")
+SWEP.VentingStopSound		= Sound("draconic.VentCloseGeneric")
 SWEP.OverheatHoldType		= "knife"
 SWEP.VentingHoldType		= "slam"
 SWEP.OverheatDamagePerInt	= 1
 SWEP.HPS					= 6
 SWEP.HeatLossInterval		= 0.1
-SWEP.HeatLossPerInterval	= 2
+SWEP.HeatLossPerInterval	= 1
 SWEP.OverheatStrength		= 2
-SWEP.OverHeatFinishPercent	= 0.17
+SWEP.OverHeatFinishPercent	= 0.32
 SWEP.VentingStrength		= 4
 SWEP.HeatRPMmin				= 400
 
@@ -93,6 +101,14 @@ _____
 * SWEP.CanVent // Whether the weapon can be manually vented or not by holding the reload key
 * SWEP.LowerRPMWithHeat // Whether or not the weapon's RPM lowers with the heat of the gun
 * SWEP.DoOverheatDamage	// Whether or not the weapon should damage the user if it overheats
+* SWEP.DoOverheatAnimation // Whether or not the weapon should play animations when overheating
+* SWEP.DoVentingAnimation // Whether or not the weapon should play animations when manually venting.
+* SWEP.DoOverheatSound // Whether the weapon should play a scripted sound when overheating or not
+* SWEP.DoVentingSound // Whether the weapon should play a scripted sound when venting (MUST BE A SCRIPTED SOUND OR ADDED WITH SOUND.ADD!)
+* SWEP.OverheatSound // Sound to play when the weapon overheats
+* SWEP.VentingSound // Sound to play when the weapon is venting (MUST BE A SCRIPTED SOUND OR ADDED WITH SOUND.ADD!)
+* SWEP.VentingStartSound // Sound to play when a weapon starts to vent
+* SWEP.VentingStopSound // Sound to play when a weapon stops venting
 * SWEP.OverheatHoldType // Holdtype to switch to while overheated
 * SWEP.VentingHoldType // Holdtype to switch to while manually venting
 * SWEP.OverheatDamagePerInt // Amount of damage the user should take when the weapon overheats, if SWEP.DoOverheatDamage == true every interval.
