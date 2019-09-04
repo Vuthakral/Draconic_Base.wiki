@@ -17,6 +17,7 @@ SWEP.IdleSequence		= "idle"
 SWEP.WalkSequence		= "idle"
 SWEP.Category			= ""
 SWEP.PrintName			= ""
+SWEP.InfoName			= ""
 SWEP.Auhtor				= ""
 SWEP.Contact			= ""
 SWEP.Purpose			= ""
@@ -40,6 +41,17 @@ SWEP.IronSightsPos = Vector(0, 0, 0)
 SWEP.IronSightsAng = Vector(0, 0, 0)
 SWEP.SS = 1
 SWEP.BS = 1
+
+SWEP.LoadAfterShot 			= false
+SWEP.LoadAfterReloadEmpty	= false
+SWEP.ManualReload			= false
+SWEP.MagazineEntity			= nil
+
+SWEP.FireModes_CanAuto	= true
+SWEP.FireModes_CanBurst = true
+SWEP.FireModes_CanSemi	= true
+SWEP.FireModes_BurstShots = 3
+SWEP.FireModes_SwitchSound = Sound("Weapon_AR2.Empty")
 
 SWEP.Primary.NumShots 		= 1
 SWEP.Primary.Spread			= 12
@@ -118,6 +130,7 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.WalkSequence ^^^
 * SWEP.Category // The category in the spawnmenu in which your weapon will appear.
 * SWEP.PrintName // The name that will appear on the HUD for your weapon.
+* SWEP.InfoName // The shorthand name which will appear when switching firing modes. Will be used for more things later on, so please do define this. It will work fine if undefined but your SWEPs may look... unprofessional down the line when I add some later features.
 * SWEP.Author // The name that will appear under the name/icon in the weapon select menu.
 * SWEP.Contact // ^^^
 * SWEP.Purpose // ^^^
@@ -139,6 +152,18 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.IronSightsAng // ^ but for angles
 * SWEP.SS // The sway scale built into source. Defaulted to 1. Sway is the movement when you move your character's vision around.
 * SWEP.BS // The bob scale built into source. Defaulted to 1. Bob is the movement when you move your character around in the world.
+
+### Firing Settings
+* SWEP.LoadAfterShot // See [This page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
+* SWEP.LoadAfterReloadEmpty // See [This page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
+* SWEP.ManualReload // See [This page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings)
+* SWEP.MagazineEntity // The entity which can be dropped from the weapon when reloading, if set. If unset this does nothing.
+
+* SWEP.FireModes_CanAuto // Can the firing mode be switched to fully automatic
+* SWEP.FireModes_CanBurst // Can the firing mode be switched to burst
+* SWEP.FireModes_CanSemi // Can the firing mode be switched to semi-automatic
+* SWEP.FireModes_BurstShots // How many times the weapon should fire when burst fired
+* SWEP.FireModes_SwitchSound // The sound which is made when the weapon switches firing modes.
 
 ### Primary Attack
 * SWEP.Primary.NumShots // The number of bullets the weapon will fire every shot
