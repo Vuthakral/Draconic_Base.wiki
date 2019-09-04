@@ -32,6 +32,8 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 `reload key`: reload primary / vent heat (battery base)<br>
 `sprint key + reload key`: reload secondary<br>
 `use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
+`use key + secondary attack key`: Switch firing mode, if weapon allows it
+`sprint key + use key + secondary attack key`: Toggle safety/passive on or off.
 `walk key + reload key`: sound taunt
 
 ### Melee
