@@ -92,10 +92,12 @@ SWEP.Secondary.ReloadAct		= ACT_VM_RELOAD
 SWEP.Secondary.Tracer			= 0
 SWEP.Secondary.ReloadHoldType	= "pistol"
 SWEP.Secondary.Sound = Sound("npc_combine.GrenadeLaunch")
+SWEP.Secondary.ChargeSound 		= Sound("")
 
 SWEP.Secondary.Projectile			 = nil
 SWEP.Secondary.ProjSpeed			 = 1250
 SWEP.Secondary.ProjInheritVelocity = false
+SWEP.Secondary.ProjectileSpawnDelay = 0
 
 SWEP.Weight = 1
 SWEP.NPCBurstShots = 2
@@ -190,10 +192,12 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Secondary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
 * SWEP.Secondary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.Secondary.Sound // Weapon's firing sound
+* SWEP.Secondary.ChargeSound // Blanked by default and will do nothing unless defined. This sound plays when the secondary attack is triggered, whereas SWEP.Secondary.Sound is triggered after ProjectileSpawnDelay is finished.
 * SWEP.Secondary.NPCSound // Firing sound used when an NPC has this weapon. If set to nil, will default to SWEP.Secondary.Sound
 * SWEP.Secondary.Projectile // Entity to fire, if set to nil fires bullet(s) instead.
 * SWEP.Secondary.ProjSpeed // Speed at which to fire the entity
 * SWEP.Secondary.ProjInheritVelocity // Whether the entity inherits velocity from the player or not
+* SWEP.Secondary.ProjectileSpawnDelay // How long of a delay (in seconds) the weapon should wait before executing a secondary attack after the button is pressed.
 
 ###  NPC Settings
 
