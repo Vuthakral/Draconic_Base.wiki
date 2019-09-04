@@ -67,6 +67,7 @@ SWEP.OverheatStrength		= 2
 SWEP.OverHeatFinishPercent	= 0.32
 SWEP.VentingStrength		= 4
 SWEP.HeatRPMmin				= 400
+SWEP.BatteryConsumPerShot	= 0.5
 
 SWEP.Primary.NumShots 		= 1
 SWEP.Primary.Spread			= 12
@@ -78,8 +79,6 @@ SWEP.Primary.RecoilHoriz	= 25
 SWEP.Primary.Force			= 0.2
 SWEP.Primary.Damage			= 12
 SWEP.Primary.RPM			= 700
-SWEP.Primary.ClipSize		= 200
-SWEP.Primary.DefaultClip	= 200
 SWEP.Primary.Automatic		= true
 SWEP.Primary.Tracer			= 1 -- https://wiki.garrysmod.com/page/Enums/TRACER
 SWEP.Primary.Sound = Sound("draconic.PewPew")
@@ -119,3 +118,4 @@ _____
 * SWEP.OverHeatFinishPercent // The percentage (from 100) that the weapon finishes overheating at. (default 0.17, means at 83% heat the weapon is finished overheating.)
 * SWEP.VentingStrength // Also a multiplier. How much heat should be dispersed if the player is manually venting. (Math is SWEP.VentingStrength times SWEP.HeatLossPerInterval)
 * SWEP.HeatRPMmin // The minimal RPM the SWEP should drop to when fully heated if SWEP.LowerRPMWithHeat == 1
+* SWEP.BatteryConsumPerShot // How much of the battery should be consumed per shot? 1 = 1%, 0.5 = 0.5%. Default value is 0.5. // Example: 0.5 = 200 shots before running out of power.
