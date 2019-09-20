@@ -20,6 +20,8 @@ This page contains a list of the hardcoded animation activities in the swep base
 
 **ACT_SHOTGUN_RELOAD_START**
 * Used for the "manual reload" / reload cycle system. (I hope someone uses this to make some older rifles, would be cool)
+* Used for the overheat/venting start animation on the battery base
 
 **ACT_SHOTGUN_RELOAD_FINISH**
 * Used for the "manual reload" / reload cycle system.
+* Used for the overheat/venting end animation on the battery base
