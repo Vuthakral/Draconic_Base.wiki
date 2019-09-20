@@ -69,7 +69,8 @@ SWEP.Primary.ClipSize		= 35
 SWEP.Primary.DefaultClip	= 35
 SWEP.Primary.DropMagReload	= false
 SWEP.Primary.APS			= 1
-SWEP.Primary.Tracer			= 1 
+SWEP.Primary.Tracer			= "Tracer" 
+SWEP.Primary.ImpactEffect	= nil
 SWEP.Primary.ReloadHoldType	= "smg"
 SWEP.Primary.Sound = Sound("weapon_galil.Single")
 SWEP.Primary.NPCSound = nil
@@ -182,7 +183,8 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Primary.DefaultClip // How much ammo the gun comes pre-loaded with when created
 * SWEP.Primary.DropMagReload // Whether or not the weapon should drop the currently loaded magazine's ammo upon being reloaded. AKA if you have 22/30 rounds and you reload, if this is set to true you lose those 22 rounds. If set to false, you only lose the 8 rounds already shot.
 * SWEP.Primary.APS // How much ammo is consumed per shot
-* SWEP.Primary.Tracer //  [https://wiki.garrysmod.com/page/Enums/TRACER](https://wiki.garrysmod.com/page/Enums/TRACER)
+* SWEP.Primary.Tracer //  [https://wiki.garrysmod.com/page/Effects](https://wiki.garrysmod.com/page/Effects)
+* SWEP.Primary.ImpactEffect // [https://wiki.garrysmod.com/page/Effects](https://wiki.garrysmod.com/page/Effects) -- Leave set to "nil" or just omit this line from your SWEP to have no fancy impact effects.
 * SWEP.Primary.ReloadHoldType // Holdtype that is used when the reload is called. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.Primary.Sound // Weapon's firing sound
 * SWEP.Primary.NPCSound // Firing sound used when an NPC has this weapon. If set to nil, will default to SWEP.Primary.Sound
