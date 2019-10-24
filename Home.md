@@ -20,6 +20,8 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * [Setting up a melee weapon](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Melee-Base-Template)
 * [Draconic Movement: speed modifiers, jump sounds, sprint sounds, etc](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Movement-Modifiers,-How-to)
 * [Setting up a battery base weapon](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Battery-Base-Template)
+* [Make your gun drop a magazine model when you reload](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Projectile-Base,-How-to...)
+* [Use the Draconic Projectile Base to make grenades, mortars, physical bullets, etc](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Projectile-Base,-How-to...)
 * [Miscellaneous Settings & Functions](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Miscellaneous-Settings-&-Functions)<br><br>
 * `SCK`: [Official User Guide to the SWEP Construction Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=153130501)
 * `SCK`: [Adding ammo counters to your weapon models](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/How-To:-Ammo-Counters-On-Weapons)
