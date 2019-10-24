@@ -23,28 +23,24 @@ Here is a list of common pages & tutorials to get people started or familiar wit
 * [Miscellaneous Settings & Functions](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Miscellaneous-Settings-&-Functions)<br><br>
 * `SCK`: [Official User Guide to the SWEP Construction Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=153130501)
 * `SCK`: [Adding ammo counters to your weapon models](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/How-To:-Ammo-Counters-On-Weapons)
+* `vFire`: [vFire settings for the Draconic SWEP Base](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/vFire-settings)
 
-## **Hardcoded Controls**<br>
-### Guns
-`mouse1`: primary attack<br>
-`mouse2`: secondary attack/ironsights or scope<br>
-`use key + mouse1`: melee attack (on weapons that support it.)<br>
-`reload key`: reload primary / vent heat (battery base)<br>
-`sprint key + reload key`: reload secondary<br>
-`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
-`use key + secondary attack key`: Switch firing mode, if weapon allows it<br>
-`sprint key + use key + secondary attack key`: Toggle safety/passive on or off.<br>
-`walk key + reload key`: sound taunt<br>
-
-### Melee
-`mouse1`: primary attack<br>
-`mouse2`: secondary attack<br>
-`use key + mouse 1`: lunge attack (if target is mouse-over.)<br>
-`reload key`: sound taunt<br>
-`use key + reload key`: inspect weapon (only works on weapons with ACT_VM_FIDGET animations)<br>
+## **Controls**<br>
+* `Primary attack key` -- Primary attack
+* `Secondary attack key` -- Secondary attack
+* `Use key + Primary attack key` -- Lunge (melee base) // Melee attack (gun/battery base)
+* `Use key + Secondary attack key` -- Switch firing modes
+* `Sprint key + Use key + Secondary attack key` -- Toggle passive AKA holster/unholster AKA safety on weapon.
+* `Reload key` -- Reload / Vent (gun/battery base)
+* `Sprint key + Reload key` -- Reload secondary
+* `Use key + Reload key` -- Inspect animation
+* `Walk key + Reload key` -- Sound taunt
 
 _____
 
 Do you have a problem or require help that *isn't* on this wiki?<br>
 Then you can ~~annoy me~~ join Draconic's Discord and ask me directly for help here:
 > [https://discord.gg/6Y7WXrX](https://discord.gg/6Y7WXrX)
+
+Do you have a feature you'd like added to the SWEP base?<br>
+Please [submit it as a new issue here on this GitHub](https://github.com/Vuthakral/Draconic_SWEP_Base/issues/new), and I will mark it appropriately and see what I can do.
