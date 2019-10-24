@@ -8,8 +8,13 @@ _____
 ## Clean Paste
 
 ```
+
 SWEP.Base			= "draconic_gun_base"
 SWEP.Gun			= "YOUR_SWEPS_ENTITY_NAME_HERE"
+
+if ( CLIENT ) then
+	SWEP.WepSelectIcon = surface.GetTextureID( "vgui/entities/drc_default" )
+end
 
 SWEP.HoldType			= "ar2"
 SWEP.CrouchHoldType		= "ar2"
@@ -39,6 +44,9 @@ SWEP.VMPos 				= Vector(0, 0, 0)
 SWEP.VMAng 				= Vector(0, 0, 0)
 SWEP.IronSightsPos = Vector(0, 0, 0)
 SWEP.IronSightsAng = Vector(0, 0, 0)
+SWEP.PassivePos = Vector(5, 0, 3)
+SWEP.PassiveAng = Vector(-15, 25, 0)
+
 SWEP.SS = 1
 SWEP.BS = 1
 
@@ -125,6 +133,7 @@ This is the part of the page that tells you what every setting on this hunk of c
 ### Definitions
 * SWEP.Base // What defines which base to use for your weapon.
 * SWEP.Gun // An identifier for your weapon. Currently unused but will be used in the future. Please identify your guns with the name.
+* SWEP.WepSelectIcon = surface.GetTextureID( "" ) // Assign a material to use for a weapon select icon (Must be a 1:1 image, e.g. 256x256, 512x512)
 * SWEP.Holdtype // The standing holdtype of your weapon. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.CrouchHoldtype ^^^
 * SWEP.IdleSequence // The idle animation of your weapon's viewmodel. This is used for idle/walking animations.
@@ -151,6 +160,8 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.VMAng // ^ but for angles
 * SWEP.IronSightsPos // The setting to set the position for your weapon's ironsights
 * SWEP.IronSightsAng // ^ but for angles
+* SWEP.PassivePos // ^ The setting to set the position for your weapon's possive position in first person
+* SWEP.PassiveAng // ^ but for angles
 * SWEP.SS // The sway scale built into source. Defaulted to 1. Sway is the movement when you move your character's vision around.
 * SWEP.BS // The bob scale built into source. Defaulted to 1. Bob is the movement when you move your character around in the world.
 
