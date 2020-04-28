@@ -7,6 +7,8 @@ Welcome to the wiki for the Draconic SWEP Base, a base made by someone who has n
 
 Looking for help with using my SWEP base? The wiki here will contain information on how to do certain things on my SWEP base, and how to utilize its features. 
 
+**THIS WIKI IS TERRIBLY OUT OF DATE AND WILL BE REWRITTEN FOLLOWING A SERIES OF MAJOR CHANGES TO THE BASE**
+
 If you are looking to request features or etc, please submit it to this github project as an issue, and I will flag it as a feature request.
 
 If you came here looking for a tutorial on how to create a basic SWEP using this base, or [add support to your model(s)](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Animation-Activity-Events) to work with this SWEP base, then you've come to the right place.
