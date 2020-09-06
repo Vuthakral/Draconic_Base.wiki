@@ -5,7 +5,7 @@ _____
 
 ## Clean paste:
 ```
-SWEP.Primary.CanMelee		= false
+SWEP.Primary.CanMelee		= true
 SWEP.Primary.MeleeSwingSound	= Sound( "" )
 SWEP.Primary.MeleeHitSoundWorld = Sound( "" )
 SWEP.Primary.MeleeHitSoundFlesh = Sound( "" )
