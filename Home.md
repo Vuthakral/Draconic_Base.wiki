@@ -8,7 +8,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
-* Per-weapon movement speed settings
+* [Per-weapon directional player speed modifiers](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to) (PDP Speeds, for short)
 * [Animaton activity events, AKA what activities are called for weapons](https://github.com/Vuthakral/Draconic_Base/wiki/Animation-Activity-Events)
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
 
