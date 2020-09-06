@@ -5,22 +5,27 @@ _____
 
 ## Clean paste:
 ```
-SWEP.Primary.CanMelee		= true
+SWEP.Primary.CanMelee		= false
 SWEP.Primary.MeleeSwingSound	= Sound( "" )
 SWEP.Primary.MeleeHitSoundWorld = Sound( "" )
 SWEP.Primary.MeleeHitSoundFlesh = Sound( "" )
 SWEP.Primary.MeleeHitSoundEnt 	= Sound( "" )
 SWEP.Primary.MeleeImpactDecal 	= ""
-SWEP.Primary.MeleeDamage		= 32
+SWEP.Primary.MeleeDamage		= 12
 SWEP.Primary.MeleeDamageType	= DMG_CLUB
 SWEP.Primary.MeleeRange			= 16.5
 SWEP.Primary.MeleeForce			= 5
 SWEP.Primary.MeleeDelayMiss		= 0.42
 SWEP.Primary.MeleeDelayHit 		= 0.54
 SWEP.Primary.CanAttackCrouched = false
-SWEP.Primary.MeleeHitActivity	= ACT_VM_HITCENTER 
-SWEP.Primary.MeleeMissActivity	= ACT_VM_HITCENTER 
-SWEP.Primary.MeleeHitDelay		= 0.22
+SWEP.Primary.MeleeHitActivity	= nil 
+SWEP.Primary.MeleeMissActivity	= ACT_VM_PRIMARYATTACK 
+SWEP.Primary.MeleeHitDelay		= 0.1
+SWEP.Primary.MeleeStartX		= 25
+SWEP.Primary.MeleeEndX			= -25
+SWEP.Primary.MeleeStartY		= -5
+SWEP.Primary.MeleeEndY			= 5
+SWEP.Primary.MeleeShakeMul		= 1
 ```
 ______
 
@@ -39,6 +44,10 @@ ______
 * SWEP.Primary.MeleeDelayMiss // If the attack **misses**, how long of a delay (in seconds) should be applied before the weapon can melee attack again.
 * SWEP.Primary.MeleeDelayHit // If the attack **hits**, how long of a delay (in seconds) should be applied before the weapon can melee attack again.
 * SWEP.Primary.CanAttackCrouched // If the weapon can perform a melee attack while the player is crouched.
-* SWEP.Primary.MeleeHitActivity	// The animation to play on the viewmodel if the melee attack **hits**. [https://wiki.garrysmod.com/page/Enums/ACT](https://wiki.garrysmod.com/page/Enums/ACT)
-* SWEP.Primary.MeleeMissActivity // The animation to play on the viewmodel if the melee attack **misses**. [https://wiki.garrysmod.com/page/Enums/ACT](https://wiki.garrysmod.com/page/Enums/ACT)
-* SWEP.Primary.MeleeHitDelay // How long (in seconds) should it take for the melee to actually impact? (Hint: 0 is as soon as the melee starts.)
+* SWEP.Primary.MeleeHitActivity	// The animation to play on the viewmodel when the melee attack **hits**. (optional) [https://wiki.garrysmod.com/page/Enums/ACT](https://wiki.garrysmod.com/page/Enums/ACT)
+* SWEP.Primary.MeleeMissActivity // The animation to play on the viewmodel when the melee attack is started [https://wiki.garrysmod.com/page/Enums/ACT](https://wiki.garrysmod.com/page/Enums/ACT)
+* SWEP.Primary.MeleeHitDelay // How long (in seconds) it should take for the melee's arc registration to start (Hint: 0 is as soon as the melee starts.)
+* SWEP.Primary.MeleeStartX // enable debug mode to see this visualized. The start direction of the swing, on the horizontal axis
+* SWEP.Primary.MeleeEndX // enable debug mode to see this visualized. The end direction of the swing, on the horizontal axis
+* SWEP.Primary.MeleeStartY // enable debug mode to see this visualized. The start direction of the swing, on the vertical axis
+* SWEP.Primary.MeleeEndY // enable debug mode to see this visualized. The end direction of the swing, on the vertical axis
