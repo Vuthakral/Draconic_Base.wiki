@@ -32,11 +32,11 @@ ______
 ## Melee Settings
 
 * SWEP.Primary.CanMelee // Enables melee ability if set to true
-* SWEP.Primary.MeleeSwingSound // Melee sound
-* SWEP.Primary.MeleeHitSoundWorld // Sound to play if the melee impacts with the world, on top of the default material impact.
-* SWEP.Primary.MeleeHitSoundFlesh // Sound to play if the melee impacts a player or NPC
-* SWEP.Primary.MeleeHitSoundEnt // Sound to play if the melee impacts a prop or entity
-* SWEP.Primary.MeleeImpactDecal // Decal to apply to the model upon impact. [https://wiki.garrysmod.com/page/util/Decal#/#Built_in_Decals](https://wiki.garrysmod.com/page/util/Decal#/#Built_in_Decals)
+* SWEP.Primary.MeleeSwingSound // Melee sound (optional)
+* SWEP.Primary.MeleeHitSoundWorld // Sound to play if the melee impacts with the world, on top of the default material impact. (optional)
+* SWEP.Primary.MeleeHitSoundFlesh // Sound to play if the melee impacts a player or NPC (optional)
+* SWEP.Primary.MeleeHitSoundEnt // Sound to play if the melee impacts a prop or entity (optional)
+* SWEP.Primary.MeleeImpactDecal // Decal to apply to the model upon impact. [https://wiki.garrysmod.com/page/util/Decal#/#Built_in_Decals](https://wiki.garrysmod.com/page/util/Decal#/#Built_in_Decals) (optional)
 * SWEP.Primary.MeleeDamage // How much damage the melee attack will do.
 * SWEP.Primary.MeleeDamageType // The damage type the melee attack is. [https://wiki.garrysmod.com/page/Enums/DMG](https://wiki.garrysmod.com/page/Enums/DMG)
 * SWEP.Primary.MeleeRange // The range at which the melee attack can reach.
