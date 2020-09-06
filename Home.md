@@ -14,6 +14,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ### **Gun Base**
 * [Simple gun template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
+* [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) AKA "How do I make a shotgun / bolt action rifle"
 * Charging firing modes & how to use
 * 2D Scopes
 * Regeneration: Ammo, Health, Armour
