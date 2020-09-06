@@ -1,4 +1,4 @@
-## How To Utilize Movement Modifiers on DSB.
+## How To Utilize Movement Modifiers on the Draconic SWEP Base
 
 By default, all of the movement modifiers for DSB are defaulted to not modify anything.<br>
 There will be a full code block below you can paste into your SWEP to customize the movement speeds, jump heights, and etc of different movements on your SWEP. However keep in mind you only need to define the ones you need. If there's ones you want to leave alone, you can just exclude them from your SWEP.
