@@ -13,7 +13,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
 
 ### **Gun Base**
-* Simple gun template
+* [Simple gun template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
 * Charging firing modes & how to use
 * 2D Scopes
 * Regeneration: Ammo, Health, Armour
