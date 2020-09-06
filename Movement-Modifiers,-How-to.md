@@ -71,7 +71,7 @@ _____
 
 ### Settings
 
-The setting names are rather self explanatory, so this section will be kept brief this time around.
+The setting names are rather self explanatory, so this section will be short.
 
 * "DoSS" = "Do Sprint Sound"
 * "DoSJCrouchS" = "Do Sprint Jump Crouch Sound"
