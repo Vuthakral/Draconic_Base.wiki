@@ -9,13 +9,16 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
 * Per-weapon movement speed settings
+* [Animaton activity events, AKA what activities are called for weapons](https://github.com/Vuthakral/Draconic_Base/wiki/Animation-Activity-Events)
+* [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
 
 ### **Gun Base**
 * Simple gun template
 * Charging firing modes & how to use
 * 2D Scopes
 * Regeneration: Ammo, Health, Armour
-* How to turn my gun into a medical tool
+* How to add a melee attack to your weapon
+* How to turn your gun into a medical tool
 * How/where to inject custom lua into a gun
 
 ### **Battery Base**
