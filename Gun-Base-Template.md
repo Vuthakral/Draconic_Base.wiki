@@ -2,7 +2,7 @@
 
 On this page you can find a template for a working gun with ironsights capability. I highly recommend you copy and paste the *first* code block without comments, and then use the rest of the page here as reference for what each setting does.
 
-Start by making a new lua file in your lua\weapons\ folder and name it what you want. e.g. yourname_gunname, or in Draconic's case, drc_example_rifle
+Start by making a new lua file in your lua\weapons\ folder and name it what you want. e.g. `drc_swepname.lua`
 _____
 
 ## Clean Paste
