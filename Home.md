@@ -17,7 +17,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) AKA "How do I make a shotgun / bolt action rifle"
 * Regeneration: Ammo, Health, Armour
 * Make the weapon take some of the user's health/armour when fired
-* How to add a melee attack to your gun
+* How to [add a melee attack to your gun](https://github.com/Vuthakral/Draconic_Base/wiki/Adding-a-Melee-Attack-To-Your-Guns.)
 * How to turn your gun into a medical tool
 * Charging firing modes & how to use
 * 2D Scopes
