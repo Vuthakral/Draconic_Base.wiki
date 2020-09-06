@@ -8,121 +8,67 @@ _____
 ## Clean Paste
 
 ```
-
 SWEP.Base			= "draconic_gun_base"
-SWEP.Gun			= "YOUR_SWEPS_ENTITY_NAME_HERE"
 
 if ( CLIENT ) then
 	SWEP.WepSelectIcon = surface.GetTextureID( "vgui/entities/drc_default" )
 end
 
-SWEP.HoldType			= "ar2"
-SWEP.CrouchHoldType		= "ar2"
-SWEP.IdleSequence		= "idle"
-SWEP.WalkSequence		= "idle"
-SWEP.Category			= ""
-SWEP.PrintName			= ""
-SWEP.InfoName			= ""
-SWEP.Auhtor				= ""
+SWEP.HoldType			= "ar2" -- https://wiki.garrysmod.com/page/Hold_Types
+SWEP.ReloadHoldType		= "ar2"
+SWEP.Category			= "Draconic"
+SWEP.PrintName			= "Draconic Gun Template"
+SWEP.InfoName			= "Example"
+SWEP.Auhtor				= "Vuthakral"
 SWEP.Contact			= ""
-SWEP.Purpose			= ""
+SWEP.Purpose			= "Example lua template for a Draconic gun"
 SWEP.Instructions		= ""
 
 SWEP.Spawnable			= true
 SWEP.AdminSpawnable		= false
 
-SWEP.Slot				= 2
+SWEP.Slot				= 1
 SWEP.SlotPos			= 0
 
-SWEP.ViewModelFOV		= 54
 SWEP.ViewModelFlip		= false
-
 SWEP.UseHands			= true
-SWEP.ViewModel			= "models/weapons/cstrike/c_rif_galil.mdl"
-SWEP.WorldModel			= "models/weapons/w_rif_galil.mdl"
-SWEP.VMPos 				= Vector(0, 0, 0)
-SWEP.VMAng 				= Vector(0, 0, 0)
-SWEP.IronSightsPos = Vector(0, 0, 0)
-SWEP.IronSightsAng = Vector(0, 0, 0)
+SWEP.DoesPassiveSprint	= false
+SWEP.ViewModel			= "models/weapons/c_pistol.mdl"
+SWEP.WorldModel			= "models/weapons/w_pistol.mdl"
+SWEP.ViewModelFOV		= 54
+SWEP.VMPos = Vector(0, 0, 0)
+SWEP.VMAng = Vector(0, 0, 0)
+SWEP.VMPosCrouch = Vector(0, 0, 0)
+SWEP.VMAngCrouch = Vector(0, 0, 0)
+SWEP.IronSightsPos = Vector(-5.854, -8.4, 3)
+SWEP.IronSightsAng = Vector(0.206, -1.349, 1.666)
 SWEP.PassivePos = Vector(5, 0, 3)
 SWEP.PassiveAng = Vector(-15, 25, 0)
-
 SWEP.SS = 1
 SWEP.BS = 1
 
-SWEP.LoadAfterShot 			= false
-SWEP.LoadAfterReloadEmpty	= false
-SWEP.ManualReload			= false
-SWEP.MagazineEntity			= nil
-
-SWEP.FireModes_CanAuto	= true
-SWEP.FireModes_CanBurst = true
-SWEP.FireModes_CanSemi	= true
-SWEP.FireModes_BurstShots = 3
-SWEP.FireModes_SwitchSound = Sound("Weapon_AR2.Empty")
-
 SWEP.Primary.NumShots 		= 1
-SWEP.Primary.Spread			= 12
-SWEP.Primary.SpreadDiv		= 200
-SWEP.Primary.Kick			= 0.76
-SWEP.Primary.RecoilUp		= 0.1
-SWEP.Primary.RecoilDown		= 0.1
+SWEP.Primary.IronRecoilMul	= 0.5
+SWEP.Primary.Spread			= 3.5
+SWEP.Primary.SpreadDiv		= 100
+SWEP.Primary.Kick			= 0.5
+SWEP.Primary.RecoilUp		= 1
+SWEP.Primary.RecoilDown		= 1
 SWEP.Primary.RecoilHoriz	= 1
 SWEP.Primary.Force			= 0.2
-SWEP.Primary.Damage			= 6
-SWEP.Primary.Ammo			= "SMG1"
-SWEP.Primary.Automatic		= true
-SWEP.Primary.RPM			= 630
-SWEP.Primary.ClipSize		= 35
-SWEP.Primary.DefaultClip	= 35
-SWEP.Primary.DropMagReload	= false
+SWEP.Primary.Damage			= 12
+SWEP.Primary.Ammo			= "pistol"
+SWEP.Primary.ReloadHoldType	= "pistol"
+SWEP.Primary.Automatic		= false
+SWEP.Primary.RPM			= 444
+SWEP.Primary.ClipSize		= 18
+SWEP.Primary.DefaultClip	= 18
 SWEP.Primary.APS			= 1
-SWEP.Primary.Tracer			= "Tracer" 
-SWEP.Primary.ImpactEffect	= nil
-SWEP.Primary.ReloadHoldType	= "smg"
-SWEP.Primary.Sound = Sound("weapon_galil.Single")
-SWEP.Primary.NPCSound = nil
-
-SWEP.Primary.Projectile			 = nil
-SWEP.Primary.ProjSpeed			 = 1250
-SWEP.Primary.ProjInheritVelocity = false
+SWEP.Primary.Tracer			= 1
+SWEP.Primary.Sound = Sound("weapon_pistol.Single")
 
 SWEP.Secondary.Ironsights	= true
-SWEP.Secondary.Scoped		= false
-SWEP.Secondary.ScopeMat		= "overlays/draconic_scope"
-SWEP.Secondary.SightsSuppressAnim = false
 SWEP.Secondary.IronFOV		= 80
-
-SWEP.Secondary.NumShots 		= 0
-SWEP.Secondary.Spread			= 3.5
-SWEP.Secondary.SpreadDiv		= 100
-SWEP.Secondary.Kick				= 0.5
-SWEP.Secondary.RecoilUp			= 1
-SWEP.Secondary.RecoilDown		= 1
-SWEP.Secondary.RecoilHoriz		= 1
-SWEP.Secondary.Force			= 0.2
-SWEP.Secondary.Damage			= 12
-SWEP.Secondary.Ammo				= "none"
-SWEP.Secondary.Automatic		= false
-SWEP.Secondary.RPM				= 444
-SWEP.Secondary.ClipSize			= 1
-SWEP.Secondary.DefaultClip		= 1
-SWEP.Secondary.DropMagReload	= false
-SWEP.Secondary.APS				= 1
-SWEP.Secondary.ReloadAct		= ACT_VM_RELOAD
-SWEP.Secondary.Tracer			= 0
-SWEP.Secondary.ReloadHoldType	= "pistol"
-SWEP.Secondary.Sound = Sound("npc_combine.GrenadeLaunch")
-SWEP.Secondary.ChargeSound 		= Sound("")
-
-SWEP.Secondary.Projectile			 = nil
-SWEP.Secondary.ProjSpeed			 = 1250
-SWEP.Secondary.ProjInheritVelocity = false
-SWEP.Secondary.ProjectileSpawnDelay = 0
-
-SWEP.Weight = 1
-SWEP.NPCBurstShots = 2
-SWEP.JackalSniper = false
 ```
 _____
 
@@ -132,7 +78,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 ### Definitions
 * SWEP.Base // What defines which base to use for your weapon.
-* SWEP.Gun // An identifier for your weapon. Currently unused but will be used in the future. Please identify your guns with the name.
 * SWEP.WepSelectIcon = surface.GetTextureID( "" ) // Assign a material to use for a weapon select icon (Must be a 1:1 image, e.g. 256x256, 512x512)
 * SWEP.Holdtype // The standing holdtype of your weapon. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
 * SWEP.CrouchHoldtype ^^^
@@ -203,12 +148,12 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.Primary.ProjSpeed // Speed at which to fire the entity.
 * SWEP.Primary.ProjInheritVelocity // Whether the entity inherits velocity from the player or not
 
-### Ironsights / Scope Overlays
+### Ironsights
 * SWEP.Secondary.Ironsights // Whether the weapon uses ironsights as a secondary function or not
-* SWEP.Secondary.Scoped // Whether the weapon uses a scope overlay or not
-* SWEP.Secondary.ScopeMat // Material to use for a scope (this system will be overhauled in the future.)
 * SWEP.Secondary.SightsSuppressAnim // Prevents firing animations while sights are down
 * SWEP.Secondary.IronFOV // FOV the player's view is transitioned into.
+
+* See this page for reference on how to use the scope system
 
 ### Secondary Attack
 * SWEP.Secondary.NumShots is the number of bullets the weapon will fire every shot
@@ -240,5 +185,5 @@ This is the part of the page that tells you what every setting on this hunk of c
 ###  NPC Settings
 
 * SWEP.Weight // In an upcoming Garry's Mod update, NPCs will be able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the [Half-Life: 2 Weapon Weights page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Half-Life-2-Weapon-Weights) for a list of relative weight numbers. 
-* SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire. This also includes the first shot, so if this value is set to 2, they will fire off three shots in a burst.
-* SWEP.JackalSniper // Added honestly just for a joke. This setting makes it so that NPCs wielding this weapon will always aim for and will always (99% of the time) hit their target with a perfect headshot.
+* SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire when the trigger is pulled, on a delay relative to the weapon's RPM
+* SWEP.NPCLoadingTime // How long of a delay (in seconds) an NPC will have in delay before they can fire the weapon again when SWEP.LoadAfterShot is set to true
