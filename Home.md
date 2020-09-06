@@ -16,6 +16,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Simple gun template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
 * [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) AKA "How do I make a shotgun / bolt action rifle"
 * Regeneration: Ammo, Health, Armour
+* Make the weapon take some of the user's health/armour when fired
 * How to add a melee attack to your weapon
 * How to turn your gun into a medical tool
 * Charging firing modes & how to use
@@ -23,6 +24,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How/where to inject custom lua into a gun
 
 ### **Battery Base**
+(battery base draws the same settings as the gun base)
 * Battery settings
 * Charging firing modes & how to integrate
 
