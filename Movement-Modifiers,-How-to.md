@@ -76,3 +76,5 @@ The setting names are rather self explanatory, so this section will be short.
 * "DoSS" = "Do Sprint Sound"
 * "DoSJCrouchS" = "Do Sprint Jump Crouch Sound"
 * These four numbers in each section are the different movement speeds tied to each direction/modifier. E.g. SpeedStandForward will only trigger when *standing*, not sprinting, and moving forwards; however SpeedCrouchForward will only trigger when *crouching*, not sprinting, and moving forwards.
+
+* Note: The default sandbox running (standing and not sprinting) speed is 250, the sandbox sprinting speed is 500.
