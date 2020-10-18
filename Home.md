@@ -28,7 +28,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How to turn your gun into a medical tool
 * Charging firing modes & how to use
 * 2D Scopes
-* How/where to inject custom lua into a gun
+* [How/where to inject custom lua into a gun](https://github.com/Vuthakral/Draconic_Base/wiki/Where-to-add-custom-lua-to-a-weapon)
 
 ### **Battery Base**
 (battery base draws the same settings as the gun base)
