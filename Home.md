@@ -10,6 +10,9 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ![](https://i.imgur.com/Wrq6sPn.png)
 
+## **General**
+* [Server config variables](https://github.com/Vuthakral/Draconic_Base/wiki/Server-configs)
+
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
 * [Per-weapon directional player speed modifiers](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to) (PDP Speeds, for short)
