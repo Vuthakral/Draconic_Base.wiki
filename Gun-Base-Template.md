@@ -14,15 +14,18 @@ if ( CLIENT ) then
 	SWEP.WepSelectIcon = surface.GetTextureID( "vgui/entities/drc_default" )
 end
 
-SWEP.HoldType			= "ar2" -- https://wiki.garrysmod.com/page/Hold_Types
+SWEP.HoldType			= "ar2"
 SWEP.ReloadHoldType		= "ar2"
-SWEP.Category			= "Draconic"
-SWEP.PrintName			= "Draconic Gun Template"
-SWEP.InfoName			= "Example"
 SWEP.Auhtor				= "Vuthakral"
 SWEP.Contact			= ""
 SWEP.Purpose			= "Example lua template for a Draconic gun"
 SWEP.Instructions		= ""
+
+SWEP.Category			= "Draconic"
+SWEP.PrintName			= "Draconic Gun Template"
+SWEP.InfoName			= "Example"
+SWEP.Manufacturer		= ""
+SWEP.InfoDescription	= ""
 
 SWEP.Spawnable			= true
 SWEP.AdminSpawnable		= false
@@ -83,9 +86,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.CrouchHoldtype ^^^
 * SWEP.IdleSequence // The idle animation of your weapon's viewmodel. This is used for idle/walking animations.
 * SWEP.WalkSequence ^^^
-* SWEP.Category // The category in the spawnmenu in which your weapon will appear.
-* SWEP.PrintName // The name that will appear on the HUD for your weapon.
-* SWEP.InfoName // The shorthand name which will appear when switching firing modes. Will be used for more things later on, so please do define this. It will work fine if undefined but your SWEPs may look... unprofessional down the line when I add some later features.
 * SWEP.Author // The name that will appear under the name/icon in the weapon select menu.
 * SWEP.Contact // ^^^
 * SWEP.Purpose // ^^^
@@ -94,6 +94,12 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.AdminSpawnable // A setting that, if set to true, will make it so only admins can spawn your weapon.
 * SWEP.Slot // The inventory slot which hte weapon will be categories into. It starts from 0. Slot 0 is your "1" key ingame.
 * SWEP.SlotPos // How far down in the slot your weapon will be placed. Again, 0 is the start.
+
+* SWEP.Category // The category in the spawnmenu in which your weapon will appear. Also appears as the header for the stats screen.
+* SWEP.PrintName // The name that will appear on the HUD & stats screen for your weapon.
+* SWEP.InfoName // The shorthand name which will appear when switching firing modes, and will appear in the stats screen in the inspection mode.
+* SWEP.Manufacturer // Company/organization that manufactures the weapon. Appears in the stats screen.
+* SWEP.InfoDescription // Short description that appears in the stats screen. Use "\n" to start a new line.
 
 ### Models
 * SWEP.ViewmodelFOV // The field of view of the viewmodel. Source displays your current weapon on a unique FOV.
@@ -184,6 +190,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 ###  NPC Settings
 
-* SWEP.Weight // In an upcoming Garry's Mod update, NPCs will be able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the [Half-Life: 2 Weapon Weights page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Half-Life-2-Weapon-Weights) for a list of relative weight numbers. 
-* SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire when the trigger is pulled, on a delay relative to the weapon's RPM
+* SWEP.Weight // NPCs are able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the [Half-Life: 2 Weapon Weights page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Half-Life-2-Weapon-Weights) for a list of relative weight numbers. 
+* SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire when the trigger is pulled, on a delay relative to the weapon's RPM.
 * SWEP.NPCLoadingTime // How long of a delay (in seconds) an NPC will have in delay before they can fire the weapon again when SWEP.LoadAfterShot is set to true
