@@ -52,7 +52,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How to set up playermodel colours
 
 ## **Material proxies**
-* "Reflection Tint": Cubemaps that scale luminosity.
+* ["Reflection Tint"](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy): Cubemaps that scale properly.
 * Using player colours on weapons
 * Compass
 * Battery weapon base: "Current Heat"
