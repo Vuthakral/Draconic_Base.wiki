@@ -1,6 +1,6 @@
 # Gun Base Template
 
-On this page you can find a template for a working gun with ironsights capability. I highly recommend you copy and paste the *first* code block without comments, and then use the rest of the page here as reference for what each setting does.
+On this page you can find a template for a working gun with ironsights capability. I highly recommend you copy and paste the *first* code block, and then use the rest of the page here as reference for what each setting does.
 
 Start by making a new lua file in your lua\weapons\ folder and name it what you want. e.g. `drc_swepname.lua`
 _____
