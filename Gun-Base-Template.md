@@ -10,22 +10,19 @@ _____
 ```
 SWEP.Base			= "draconic_gun_base"
 
-if ( CLIENT ) then
-	SWEP.WepSelectIcon = surface.GetTextureID( "vgui/entities/drc_default" )
-end
-
 SWEP.HoldType			= "ar2"
 SWEP.ReloadHoldType		= "ar2"
-SWEP.Auhtor				= "Vuthakral"
-SWEP.Contact			= ""
-SWEP.Purpose			= "Example lua template for a Draconic gun"
+SWEP.Contact			= "Steam: Vuthakral \nDiscord: Vuthakral#9761 " -- use \n to start a new line in any of these fields.
+SWEP.Purpose			= ""
 SWEP.Instructions		= ""
+SWEP.WepSelectIcon 		= "vgui/entities/drc_default"
 
 SWEP.Category			= "Draconic"
-SWEP.PrintName			= "Draconic Gun Template"
-SWEP.InfoName			= "Example"
-SWEP.Manufacturer		= ""
-SWEP.InfoDescription	= ""
+SWEP.PrintName			= "Draconic Base"
+SWEP.Author				= "Vuthakral"
+SWEP.InfoName			= nil
+SWEP.Manufacturer		= nil
+SWEP.InfoDescription	= nil
 
 SWEP.Spawnable			= true
 SWEP.AdminSpawnable		= false
@@ -81,12 +78,9 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 ### Definitions
 * SWEP.Base // What defines which base to use for your weapon.
-* SWEP.WepSelectIcon = surface.GetTextureID( "" ) // Assign a material to use for a weapon select icon (Must be a 1:1 image, e.g. 256x256, 512x512)
+* SWEP.WepSelectIcon = string path to vmt // Assign a material to use for a weapon select icon (Must be a 1:1 image, e.g. 256x256, 512x512)
 * SWEP.Holdtype // The standing holdtype of your weapon. [https://wiki.garrysmod.com/page/Hold_Types](https://wiki.garrysmod.com/page/Hold_Types)
-* SWEP.CrouchHoldtype ^^^
-* SWEP.IdleSequence // The idle animation of your weapon's viewmodel. This is used for idle/walking animations.
-* SWEP.WalkSequence ^^^
-* SWEP.Author // The name that will appear under the name/icon in the weapon select menu.
+* SWEP.ReloadHoldtype // holdtype reload animation to play (doesn't always sync well)
 * SWEP.Contact // ^^^
 * SWEP.Purpose // ^^^
 * SWEP.Instructions // ^^^
@@ -97,6 +91,7 @@ This is the part of the page that tells you what every setting on this hunk of c
 
 * SWEP.Category // The category in the spawnmenu in which your weapon will appear. Also appears as the header for the stats screen.
 * SWEP.PrintName // The name that will appear on the HUD & stats screen for your weapon.
+* SWEP.Author // The name that will appear under the name/icon in the weapon select menu.
 * SWEP.InfoName // The shorthand name which will appear when switching firing modes, and will appear in the stats screen in the inspection mode.
 * SWEP.Manufacturer // Company/organization that manufactures the weapon. Appears in the stats screen.
 * SWEP.InfoDescription // Short description that appears in the stats screen. Use "\n" to start a new line.
