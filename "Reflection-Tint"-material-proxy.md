@@ -33,6 +33,7 @@ In your **VMT** file of your object:
 
 # All proxies:
 `drc_ReflectionTint` : As shown above. Simply scales the cubemap with full control of tint in the VMT.<br>
+`drc_ReflectionTint_EntityColour` : ReflectionTint but the base tint is derived from the model's colour (toolguns can affect this.)<br>
 `drc_ReflectionTint_PlayerColour` : ReflectionTint but the base tint is derived from the player's set colour.<br>
 `drc_ReflectionTint_WeaponColour` : ReflectionTint but the base tint is derived from the player's set weapon colur.<br>
 `drc_ReflectionTint_EyeColour` : ReflectionTint but the base tint is derived from the player's set eye colour.<br>
