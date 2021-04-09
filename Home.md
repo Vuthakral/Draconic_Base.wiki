@@ -40,6 +40,9 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * Explanation on the melee arc system
 * Simple melee weapon template
 
+### **Attachment Base**
+* Bullet Profiles AKA ammunition modifiers
+
 ## **Projectile Base**
 * Projectile types & what they do
 * Projectile settings explained
@@ -48,9 +51,6 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How to make: Sticky
 * How to make: Supercombine
 * How to make them heal instead of hurt
-
-## **Attachment Base**
-* Bullet Profiles AKA ammunition modifiers
 
 ## **Playermodels & Extensions**
 * How to set up playermodel colours
