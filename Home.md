@@ -49,6 +49,9 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How to make: Supercombine
 * How to make them heal instead of hurt
 
+## **Attachment Base**
+* Bullet Profiles AKA ammunition modifiers
+
 ## **Playermodels & Extensions**
 * How to set up playermodel colours
 
