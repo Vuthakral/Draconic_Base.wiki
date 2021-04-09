@@ -41,7 +41,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * Simple melee weapon template
 
 ### **Attachment Base**
-* Bullet Profiles AKA ammunition modifiers
+* [Bullet Profiles AKA ammunition modifiers](https://github.com/Vuthakral/Draconic_Base/wiki/Bullet-Profile---Ammunition-Modifier)
 
 ## **Projectile Base**
 * Projectile types & what they do
