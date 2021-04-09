@@ -138,3 +138,15 @@ ENT.BulletTable = {
 * RecoilHoriz = `number`
 * ClipSizeMul = `number` | Multiplier for the "size" of a bullet. Can increase/decrease the amount of ammo can/will be loaded into the weapon's current magazine. Intended to be used in tandem with magazine attachments later on when I have time to code them. For example sake: If a weapon has 30 shots and ClipSizeMul is set to 0.5, it will only have 15 rounds. The easiest way to calculate this setting realistically is the find the percentage difference in size from whatever the standard round is you're comparing to the one you're setting up this profile for, and subtract it from 100, giving you the number you need in percentage. E.g. If a round laying flat on its side on a table is (example sake) approx. 1 inch high, and the onew you're designing this profile for is 1.2 inches high, this would make it 20% larger than the standard round, meaning ClipSizeMul would need to be set to 0.8, which is 80%. (100 - 20 = 80 -> 80% -> 0.8). It sounds stupid, but it works.
 * ImpactDecal = `any valid decal` | This function runs off of util.Decal, so it can currently only handle premade decals. https://wiki.facepunch.com/gmod/util.Decal contains a list of these.
+
+### Step 4: Adding the bullet bullet profile to your weapon.
+Simply paste this into your weapon, and replace "REPLACE ME" with your lua file's name, e.g. `drc_att_bprofile_specialround`.
+<hr>
+
+```
+SWEP.AttachmentTable = {
+	AmmunitionTypes = {"REPLACE ME"}
+}
+```
+<hr>
+Please note this system is in its infancy, and is very experimental. Please report any issues to me directly through either the github issues here, or by contacting me on Steam/Discord.
