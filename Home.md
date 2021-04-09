@@ -19,6 +19,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
 
 ### **Gun Base**
+* [Viewmodel Attachments for the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Viewmodel-Attachments-for-the-Draconic-Base)
 * [Simple gun template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
 * [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) AKA "How do I make a shotgun / bolt action rifle"
 * Regeneration: Ammo, Health, Armour
