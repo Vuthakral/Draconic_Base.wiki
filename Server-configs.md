@@ -12,4 +12,8 @@ This page briefly summarizes the serverside configuration variables and what the
 
 * `sv_drc_inspections` : (Default: 1) Enables weapons to use the "inspection screen" which shifts the weapon's perspective, hides the crosshair, and brings up a screen showing the weapon's general statistics. Set to 0 to disable.
 
+* `sv_drc_inspect_hideHUD` (Default: 0) Hides the HUD associated with weapon inspection for all players. For servers / gamemodes that utilize toggled inspections for gameplay elements.
+
 * `sv_drc_passives` : (Default: 1) Enables weapons to go into passive mode in its entirety. Oveerrides sprint passives. Set to 0 to disable all passive mode functionality of Draconic weapons.
+
+* `sv_drc_forcebasegameammo` : (Default: 0) Forces weapons utilizing the bullet profile system to use base-game ammunition, if they aren't already. Included mainly for people who want to use weapon packs on the workshop that utilize custom ammunition types in places like Half-Life 2.
