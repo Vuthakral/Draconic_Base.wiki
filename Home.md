@@ -1,9 +1,7 @@
 # **Draconic Base Wiki**
 Welcome to the wiki for the Draconic Base. Here you can find information on just about every system the base offers explained in the shortest & simplest ways possible.
 
-This Wiki is undergoing a complete rewrite which I am working on as I have the inspiration to do so. Some pages / links aren't set up yet.
-
-__**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933) when developing an addon. The github repository can become out of date or home to experimental / test versions at any time with no warning.
+__**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933) when developing an addon or trying to get code for a dedicated server. The github repository can become out of date or home to experimental / test versions at any time with no warning.
 
 
 # **INDEX**
