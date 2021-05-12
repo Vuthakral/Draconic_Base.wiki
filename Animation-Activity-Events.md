@@ -14,6 +14,18 @@ This page contains a list of the hardcoded animation activities in the swep base
 **ACT_VM_FIDGET**
 * Called by any Draconic SWEP for inspect animations.
 
+**ACT_VM_IDLE**
+* Self explanatory.
+
+**ACT_WALK**
+* Called by any Draconic SWEP for walking animations.
+
+**ACT_RUN**
+* Called by any Draconic SWEP for sprinting animations.
+
+**ACT_JUMP**
+* (Not implemented yet) Called by any Draconic SWEP for jumping animations.
+
 **ACT_SHOTGUN_PUMP**
 * Called on SWEP:EndReload() if self.LoadAfterReloadEmpty == true (plays animation if reloaded from an empty clip1)
 * Called on SWEP:ManuallyLoadAfterReload() if self.LoadAfterReloadEmpty == true, as addendum to SWEP:FinishManualReload()
