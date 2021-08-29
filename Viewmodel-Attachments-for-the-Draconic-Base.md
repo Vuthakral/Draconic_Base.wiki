@@ -11,4 +11,4 @@ The #1 rule of thumb for muzzles: All rotation values must be set to 0. More spe
 But why is this so important? Because the dynamic camera movements are relative to the muzzle attachment. An upside-down muzzle attachment, or one facing sideways, will result in snappy camera movements, or the camera randomly rolling sideways during animations.
 
 Rule #2 of muzzle attachments on the Draconic base, they **MUST** be named `muzzle`!
-Any attempts to use a muzzle attachment on a weapon viewmodel on the Draconic Base is very likely to result in visual errors with effects.
+Any attempts to use a muzzle attachment on a weapon viewmodel on the Draconic Base that isn't named `muzzle` is very likely to result in visual errors with effects.
