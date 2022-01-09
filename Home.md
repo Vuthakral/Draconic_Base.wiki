@@ -12,6 +12,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Server config variables](https://github.com/Vuthakral/Draconic_Base/wiki/Server-configs)
 * [Global lua functions added by the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Lua-functions)
 * ["My content I made is out of date, how do I update it?"](https://github.com/Vuthakral/Draconic_Base/wiki/Update-Progression)
+* [Changelogs](https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-List)
 
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
