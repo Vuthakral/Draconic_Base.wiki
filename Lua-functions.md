@@ -11,7 +11,7 @@
 Gets the key bound to a given keybind string. e.g. `+attack". Returns "```<NO KEY>```" string if no key is bound. Returns the bound key as a string otherwise.
 
 [S] : `DRC:EmitSound(<source> entity, <near> sound, <far> sound, <distance> integer)`<br>
-The function used to play a scripted sound with near/far non-mono sounds.
+The function is used to play a scripted sound with near/far sounds. DSP is automatically handled.
  * `source`: The entity that the sound originates from
  * `near` : The sound to play when inside the minimum `distance`
  * `far` : The sound to play when outside the minimum `distance`, on top of `near`.
