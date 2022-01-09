@@ -2,6 +2,8 @@ The "Bullet Profile" type of the attachment base entity is used to define the ch
 
 Currently, this is just used to define a bullet's characteristics to be applied solely to a weapon. Later on it will be integrated as an "ammunition type" to be able to be selected from in an attachment menu.
 
+### Note: While not required, it is highly recommended you consider not just making one of these for every single gun in your pack. You can use one for multiple weapons.
+
 ### Step 1: Create a lua file for the attachment.
 Browse to your addon's folder. You must create/save a lua document under the folder `lua\entities\`. What you name this file is up to you, but for your own convenience sake I would recommend naming it along the lines of `drc_att_bprofile_<yourattnamehere>`. This helps to find what you are looking for when sorting files alphabetically (the standard for the vast majority of file browsers.)
 
