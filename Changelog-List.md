@@ -1,4 +1,5 @@
 This list goes from newest to old, meaning the first one listed is the newest.
+Version numbers only change when a compatibility update is made. This means hotfixes and general updates will be unversioned.
 
 1/9/22 (1.0 -> 1.01) : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog:-Jan.-8th,-2022.-(1.0-to-1.01)
 
