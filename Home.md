@@ -58,7 +58,8 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ## **Material proxies**
 * ["Reflection Tint"](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy): Cubemaps that scale properly.
-* Using player colours on weapons
+* Using DRC colours on weapons
+* [drc_PlayerSpray](https://github.com/Vuthakral/Draconic_Base/wiki/drc_PlayerSpray): Let players have their spray appear on content.
 * Compass
 * Battery weapon base: "Current Heat"
 * Gun & battery base: "Scroll Magazine"
