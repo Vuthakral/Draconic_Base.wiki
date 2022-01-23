@@ -44,6 +44,17 @@ ENT.BulletTable = {
 	PvEUseHL2Scale = true,
 	EvPUseHL2Scale = true,
 	DamageType = DMG_BULLET,
+	HitboxDamageMuls = {
+		["HITGROUP_GENERIC"] = 1,
+		["HITGROUP_HEAD"] = 1,
+		["HITGROUP_CHEST"] = 1,
+		["HITGROUP_STOMACH"] = 1,
+		["HITGROUP_LEFTARM"] = 1,
+		["HITGROUP_RIGHTARM"] = 1,
+		["HITGROUP_LEFTLEG"] = 1,
+		["HITGROUP_RIGHTLEG"] = 1,
+		["HITGROUP_GEAR"] = 1,
+	},
 	MaterialDamageMuls = {
 		MAT_DEFAULT = 1,
 		MAT_ANTLION = 1,
@@ -142,6 +153,7 @@ ENT.BulletTable = {
 * PvEUseHL2Scale = `true` or `false` | Whether or not PvE damage should be scaled with the current game difficulty setting like Half-Life 2 weapons are. (default: `true`) (Game difficulty convar is skill 1-3, with 1 being easy, 2 being medium, and 3 being hard.)
 * EvPUseHL2Scale = `true` or `false` | Same as the previous, except scaling for NPCs & NextBots vs players.
 * DamageType = `DMG Enum` | https://wiki.facepunch.com/gmod/Enums/DMG
+* HitboxDamageMuls - `table` | Scale damage times this number based on the hitbox a bullet has connected with. Half-Life 2's original bullet scaling still applies here, so factor that into your own numbers. E.g. a headshot will still do 2x base damage, then multiplied by this. Chest is 1x, gut 0.8x, arms & legs 0.2x
 * MaterialDamageMuls = `table` | Scale damage times this number based on the impacted material type. There is no complete list of all MAT enums, but I believe I've covered about 90% of them. You can remove any you don't need. If you happen upon one I've missed it will print it to the console. Please report them to me!
 * SplashRadius = `Distance in world units` | For hitscan bullets, how large should the splash radius be? (default: `nil`)
 * SplashDamageMul = `number` | mutiplier for how much the base damage the splash should deal from the weapon's primary damage, after being affected by the rest of the above modifiers. (Scales damage down as the distance from the splash origin increases.) (Default: `1`)
