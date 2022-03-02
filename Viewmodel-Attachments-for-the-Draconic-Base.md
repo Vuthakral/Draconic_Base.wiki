@@ -1,7 +1,7 @@
 This page describes the **required** orientation & naming for attachments on viewmodels for guns on the Draconic Base.
 
 ### Muzzles
-The #1 rule of thumb for muzzles: All rotation values must be set to 0. More specifically, please observe the following image:
+The #1 rule of thumb for muzzles: All rotation values must be set to a value which has the X axis (red) pointing forward, more specifically it must match the example image below:
 <hr>
 
 ![](https://i.imgur.com/OJipP83.png)
