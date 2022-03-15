@@ -76,7 +76,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * drc_PlayerColour2
 * [drc_PlayerSpray](https://github.com/Vuthakral/Draconic_Base/wiki/drc_PlayerSpray)
 
-### Cubmmaps / Envmaps & Other Misc. HDR <-> LDR Fixes
+### Cubemaps / Envmaps & Other Misc. HDR <-> LDR Fixes
 * [drc_ReflectionTint](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
 * [drc_ReflectionTint_EntityColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
 * [drc_ReflectionTint_EyeColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
