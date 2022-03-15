@@ -16,6 +16,8 @@ local NPCTargets = {
 	"npc_helicopter",
 	"npc_strider",
 	"npc_turret_floor",
+	"npc_cscanner",
+	"npc_clawscanner",
 	"monster_turret",
 	"monster_apache",
 	"monster_osprey",
