@@ -20,6 +20,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Modify a player's speeds & jump heights](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to)
 * [Animaton activity events, AKA what activities are called for weapons](https://github.com/Vuthakral/Draconic_Base/wiki/Animation-Activity-Events)
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
+* [**Free to use custom code for more advanced weapon systems**](https://github.com/Vuthakral/Draconic_Base/wiki/Custom-SWEP-and-Entity-Lua-Repository)
 
 ### **Gun Base**
 * [**Requirement**: Muzzle Attachment](https://github.com/Vuthakral/Draconic_Base/wiki/Viewmodel-Attachments-for-the-Draconic-Base)
