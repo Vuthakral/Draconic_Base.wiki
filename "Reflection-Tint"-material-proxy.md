@@ -26,7 +26,7 @@ In your **VMT** file of your object:
 
 `$cubemaptint` : Draconic Base parameter. Tints the channel of the respective value (xyz -> rgb). (Default: "[ 1 1 1 ]") (Multiplicative.)<br>
 `$cubemappower` : Draconic Base parameter. General scale for the entire effect. Increase either this or individual $cubemaptint channels to high amounts if you need your cubemaps to glow in the dark still, for effects reasons. (Default: 1)<br>
-`$cubemapmin` : Draconic Base parameter. Minimum amount the cubemap can be scaled down to, in light environments. (Default: 0)<br>
+`$cubemapmin` : Draconic Base parameter. Minimum amount the cubemap can be scaled down to. **Changing this value to anything higher than 0 can and will create cubemaps which appear even in pitch black spaces. I advise you do not use this for general objects and only use it when needed for objects with self illumination that is masked.** (Default: 0)<br>
 `$cubemapmax` : Draconic Base parameter. Maximum amount the cubemap can be scaled up to, in light environments. (Default: 1)<br>
 `$cubemapldrmul` : Draconic Base parameter. Multiplier amount for cubemaps in an LDR map. (see below)<br>
 `$cubemaphdrmul` : Draconic Base parameter. Multiplier amount for cubemaps in an HDR map. Generally, you will only want to modify all above parameters BEFORE using either this or LDR mul. You should only use this & LDR mul to correct the cubemaps so they look similar between LDR & HDR maps. (The Draconic Base already tries to do this automatically but it may not be perfect.)<br>
