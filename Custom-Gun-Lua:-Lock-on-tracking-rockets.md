@@ -14,6 +14,11 @@ local NPCTargets = {
 	"npc_combinegunship",
 	"npc_combinedropship",
 	"npc_helicopter",
+	"npc_strider",
+	"npc_turret_floor",
+	"monster_turret",
+	"monster_apache",
+	"monster_osprey",
 	"monster_alien_controller",
 	"monster_nihilanth",
 	"monster_bigmomma"
@@ -39,6 +44,19 @@ function SWEP:DoCustomThink()
 	if !IsValid(tgt) then return end
 	local class = tgt:GetClass()
 	if tgt:IsNPC() && !table.HasValue(NPCTargets, class) then return end
+	if tgt:IsPlayer() then return end
+	if tgt:IsNextBot() then return end
+	
+	self.AntiWallhack_TR = util.TraceLine({
+		start = ply:EyePos(),
+		endpos = tgt:GetPos() + tgt:OBBCenter()
+	})
+	
+	if self.AntiWallhack_TR.Hit && self.AntiWallhack_TR.Entity != tgt then
+		self.LockTime = 0
+		self.LockingSound:Stop()
+		self.LockedSound:Stop()
+	return end
 	
 	if IsValid(tgt) then
 		if !self.LockingSound:IsPlaying() then self.LockingSound:Play() end
@@ -78,6 +96,14 @@ function SWEP:DrawCustom2DScopeElements()
 	if !IsValid(tgt) then return end
 	local class = tgt:GetClass()
 	if tgt:IsNPC() && !table.HasValue(NPCTargets, class) then return end
+	if tgt:IsPlayer() then return end
+	if tgt:IsNextBot() then return end
+	
+	if self.AntiWallhack_TR.Hit && self.AntiWallhack_TR.Entity != tgt then
+		self.LockTime = 0
+		self.LockingSound:Stop()
+		self.LockedSound:Stop()
+	return end
 	
 	local f1 = Color(255, 0, 0)
 	local f2 = Color(255, 100, 0)
