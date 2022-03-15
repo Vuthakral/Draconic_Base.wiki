@@ -43,13 +43,8 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * [Bullet Profiles AKA ammunition modifiers](https://github.com/Vuthakral/Draconic_Base/wiki/Bullet-Profile---Ammunition-Modifier)
 
 ## **Projectile Base**
-* Projectile types & what they do
-* Projectile settings explained
-* How to make: Simple projectile
-* How to make: Explosive
-* How to make: Sticky
-* How to make: Supercombine
-* How to make them heal instead of hurt
+* [Projectile Base Overview & Examples](https://github.com/Vuthakral/Draconic_Base/wiki/Projectile-Base:-Overview-&-Examples)
+* [Projectile types & what they do](https://github.com/Vuthakral/Draconic_Base/wiki/Projectile-Base:-Types-of-Projectiles)
 
 ## **Playermodels & Extensions**
 * How to set up playermodel colours
