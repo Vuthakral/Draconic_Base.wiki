@@ -16,19 +16,16 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
-* [Per-weapon directional player speed modifiers](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to) (PDP Speeds, for short)
+* [Modify a player's speeds & jump heights](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to)
 * [Animaton activity events, AKA what activities are called for weapons](https://github.com/Vuthakral/Draconic_Base/wiki/Animation-Activity-Events)
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
 
 ### **Gun Base**
-* [Viewmodel Attachments for the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Viewmodel-Attachments-for-the-Draconic-Base)
-* [Simple gun template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
-* [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) AKA "How do I make a shotgun / bolt action rifle"
+* [**Requirement**: Muzzle Attachment](https://github.com/Vuthakral/Draconic_Base/wiki/Viewmodel-Attachments-for-the-Draconic-Base)
+* [Basic Gun Template](https://github.com/Vuthakral/Draconic_Base/wiki/Gun-Base-Template)
+* [Manual loading](https://github.com/Vuthakral/Draconic_Base/wiki/LoadAfterShot,-LoadAfterReloadEmpty,-and-ManualReload-settings) (AKA "How do I make a shotgun / bolt action rifle")
 * Regeneration: Ammo, Health, Armour
-* Make the weapon take some of the user's health/armour when fired
-* How to [add a melee attack to your gun](https://github.com/Vuthakral/Draconic_Base/wiki/Adding-a-Melee-Attack-To-Your-Guns.)
-* How to turn your gun into a medical tool
-* Charging firing modes & how to use
+* [Add a melee attack to your gun](https://github.com/Vuthakral/Draconic_Base/wiki/Adding-a-Melee-Attack-To-Your-Guns.)
 * 2D Scopes
 * [How/where to inject custom lua into a gun](https://github.com/Vuthakral/Draconic_Base/wiki/Where-to-add-custom-lua-to-a-weapon)
 
@@ -57,10 +54,39 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 * How to set up playermodel colours
 
 ## **Material proxies**
-* ["Reflection Tint"](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy): Cubemaps that scale properly.
-* Using DRC colours on weapons
-* [drc_PlayerSpray](https://github.com/Vuthakral/Draconic_Base/wiki/drc_PlayerSpray): Let players have their spray appear on content.
-* Compass
-* Battery weapon base: "Current Heat"
-* Gun & battery base: "Scroll Magazine"
-* Gun & battery base: "Rotate Magazine"
+### Functionality & Visual Effects
+* drc_Blink
+* drc_Compass
+* drc_HealthBlend
+* drc_LL
+* drc_LL_HitPos
+* drc_ScrollPitch
+* drc_RotateHealth
+* drc_ScrollHP
+* drc_ScrollHeat
+* drc_ScrollMag
+* drc_RotateMag
+* drc_CurBloom
+* drc_CurCharge
+* drc_CurHeat
+* drc_IsLoading
+
+### Player Representation
+* drc_PlayerColours
+* drc_WeaponColours
+* drc_EyeColour
+* drc_EnergyColour
+* drc_PlayerColour1
+* drc_PlayerColour2
+* [drc_PlayerSpray](https://github.com/Vuthakral/Draconic_Base/wiki/drc_PlayerSpray)
+
+### Cubmmaps / Envmaps & Other Misc. HDR <-> LDR Fixes
+* [drc_ReflectionTint](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_EntityColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_EyeColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_PlayerColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_PlayerTint1](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_PlayerTint2](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_ReflectionTint_WeaponColour](https://github.com/Vuthakral/Draconic_Base/wiki/%22Reflection-Tint%22-material-proxy)
+* [drc_EnvmapFallback]()
+* [drc_ScalingRimLight]()
