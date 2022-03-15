@@ -1,6 +1,7 @@
 This list goes from newest to old, meaning the first one listed is the newest.
 Version numbers only change when a compatibility update is made. This means hotfixes and general updates will be unversioned.
 
+* 3/14/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-March-14th-2022
 * 2/8/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-February-8th-2022
 * 1/9/22-2/5/22 : https://github.com/Vuthakral/Draconic_Base/wiki/Hotfixes-&-updates-from-January-9th-to-February-5th
 * 1/9/22 (1.0 -> 1.01) : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog:-Jan.-8th,-2022.-(1.0-to-1.01)
