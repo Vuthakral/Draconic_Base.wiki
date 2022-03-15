@@ -16,6 +16,7 @@ __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles
 
 ## **Weapon Base**
 * Draconic's debug mode & how it can help you develop for weapons
+* [Force Thirdperson on a player with a Draconic weapon equipped.](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEPs-Thirdperson-Settings)
 * [Modify a player's speeds & jump heights](https://github.com/Vuthakral/Draconic_Base/wiki/Movement-Modifiers,-How-to)
 * [Animaton activity events, AKA what activities are called for weapons](https://github.com/Vuthakral/Draconic_Base/wiki/Animation-Activity-Events)
 * [Predefined sounds in the Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-SWEP-Base's-predefined-sounds.)
