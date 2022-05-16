@@ -76,3 +76,9 @@ ent:GetNWBool("DRC_Shielded")
 ```lua
 if Draconic then
 ```
+
+## That's cool and all, but I'm not developing a HUD / Display.
+```lua
+DRC:AddShield(ENTITYGOESHERE, amount)
+DRC:SubtractShield(ENTITYGOESHERE, amount)
+```
