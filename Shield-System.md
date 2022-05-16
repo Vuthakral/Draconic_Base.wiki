@@ -1,0 +1,62 @@
+### The shield system in the Draconic Base is still under early development and will have more features added in the future as they are thought of / requested.
+
+### Example Code paste
+```lua
+	local shieldtable = {
+		["Regenerating"] = true, -- Should the shield regenerate at all?
+		["RegenDelay"] = 5, -- Delay (in seconds) before the shield will regenerate after taking damage.
+		["RegenAmount"] = 33, -- Amount (per second) which the shield will regenerate
+		["Health"] = 100, -- Total HP of the shield
+		["Effects"] = {
+			["BloodEnum"] = BLOOD_COLOR_RED, -- The colour of blood particles that the entity should make when the shields are down
+			["Impact"] = "", -- Optionally add an effect to any of these
+			["Deplete"] = "",
+			["Recharge"] = "",
+		},
+		["Sounds"] = {
+			["Impact"] = "", -- Optionally add a sound to any of these
+			["Deplete"] = "",
+			["Recharge"] = "",
+		},
+		["Material"] = "models/vuthakral/shield_example",
+		["AlwaysVisible"] = false,
+		["ScaleMax"] = 1.15, -- The scale the shield will reach when taking damage
+		["ScaleMin"] = 1.05, -- The scale the shield will be when idle.
+	}
+		
+	 DRC:SetShieldInfo(ENTITYGOESHERE, true, shieldtable)
+```
+
+## Example vmt of a shield material
+(This tints with the player's energy colour, to tint it to a specific colour just remove the drc_EnergyColour proxy and set the vector $emissiveBlendTint)
+```cs
+"VertexLitGeneric"
+{
+	$basetexture	"models\debug\debugwhite"
+
+ 	$model		1
+	$nocull		1
+	$translucent	1
+	$nodecal		1
+
+	$color2	"[ 1 1 1 ]"
+
+	$emissiveBlendEnabled	1
+	$emissiveBlendTexture	"models\vuthakral\shield_arcs"
+	$emissiveBlendBaseTexture	"models\debug\debugwhite"
+	$emissiveBlendFlowTexture	"models\vuthakral\shield_flow"
+	$emissiveBlendTint		"[ 1 1 1 ]"
+	$emissiveBlendStrength 	1
+	$emissiveBlendScrollVector	"[ .4 .4 ]"
+
+	Proxies
+	{
+
+		drc_ShieldFade{}
+		drc_EnergyColour
+		{
+			resultVar	$emissiveBlendTint	
+		}
+	}
+}
+```
