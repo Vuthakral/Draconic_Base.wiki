@@ -60,3 +60,19 @@
 	}
 }
 ```
+
+## Ok, but how do I make my HUD / etc compatible with it?
+`DRC:GetShield(ENTITYGOESHERE)` will return these first two useful values: Current shield, and max shield. So you could use it like this:
+```lua
+local shp, mshp = DRC:GetShield(ENTITYGOESHERE)
+```
+and from then on the value shp will be the shield's current health, and mshp will be the shield's max health.
+
+> But then how do I even detect if an entity/player is shielded?
+```lua
+ent:GetNWBool("DRC_Shielded")
+```
+> But what if my content is aimed at being compatible without your shields too?
+```lua
+if Draconic then
+```
