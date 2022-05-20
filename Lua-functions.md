@@ -42,6 +42,9 @@ Unfinished, experimental.
 [S/C] : `DRC:RemoveAttachedLights(<entity> ent)`<br>
 Removes projected textures added via the Draconic Base.
 
+[C] : `DRC:DLight(<entity> ent, <vector> pos, <color> col, <int>size, <time in seconds>lifetime, <bool>emissive)`
+Creates a parented DLight on the specific entity at the specified position, auto-corrects for LDR & emissive use when creating a non-elight.
+
 [S/C] : `DRC:GetSWLightMod()`<br>
 Returns a vector intended to be used for colour tinting with the Simple Weather's modified lighting.
 
