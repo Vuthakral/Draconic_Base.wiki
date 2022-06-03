@@ -26,7 +26,7 @@
 		
 	 DRC:SetShieldInfo(ENTITYGOESHERE, true, shieldtable)
 ```
-DRC:SetShieldInfo(<ent> entity, <true/false> enabled/disabled, <tbl> shield information)
+DRC:SetShieldInfo(`<ent>` entity, `<true/false>` enabled/disabled, `<table>` shield information)
 
 ## Example vmt of a shield material
 (This tints with the player's energy colour, to tint it to a specific colour just remove the drc_EnergyColour proxy and set the vector $emissiveBlendTint)
