@@ -22,6 +22,9 @@ sound.Add({
 
 This above example will play random Half-Life 2 rebel male pain sounds whenever `vs_yourthing.soundtype` is called. In order to set this up, you can add your sound files in there instead, and change the `name` to what you want to be called. For the sake of making your editing easier, I suggest keeping a good naming convention. For example, in the Half-Life 2 VoiceSet pack these are named in the ways such was `vs_rebelmale.pain_minor`, `vs_rebelmale.respawn`, `vs_rebelmale.greeting`, etc. **IMPORTANT NOTE** These *MUST* be unique! If they are not unique then you will overwrite or have your sound overwitten with another!
 
+**Notes**:
+- You should ALWAYS use `CHAN_VOICE` for your sounds **EXCEPT** for death sounds. The engine is hard-coded to mute CHAN_VOICE audio if the entity playing the sound is dead. Set death sounds to `CHAN_AUTO`
+
 ### **[2]** Set up your VoiceSet.
 Setting up the VoiceSet is the easier part of this whole process. Simply copy this table below into an autorun file, fill in the required bits, and then remove anything your VoiceSet does not need. The command called at the end will register your VoiceSet with the Draconic Base.
 
