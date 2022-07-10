@@ -78,4 +78,12 @@ Creates a dynamic particle effect like an explosion. Handles all physics, colour
 [S] : `DRC:CallGesture(<entity> ent, <gesture slot> slot, <activity name> act, <bool> autokill)`<br>
 Calls an activity to be played on a given entity. See [this page](https://wiki.facepunch.com/gmod/Enums/GESTURE_SLOT) for a list of valid gesture slots.
 
+[S/C] : `DRC:RoomSize(<entity or vector> pos)`: Returns a "size score" of a room based on a given position. If called on a player/NPC/NextBot it will use their EyePos instead.
 
+[S/C] : `DRC:GetRoomSizeName(size)` -- To be used with DRC:RoomSize() (see above). Returns a string of the general "room size" by Draconic definitions. Possible returns, in order from smallest to largest, are as follows:
+- Vent (EXTREMELY tiny)
+- Small (Uncommon)
+- Regular (Very common)
+- Large (Common on gm_ style maps as they tend to have huge rooms)
+- Outdoors (Uncommon but not as uncommon as small, very high world ceilings often cause Valley instead of this, but narrow passageways / alleyways are likely to cap it back down to this)
+- Valley (Very common in outdoor environments)
