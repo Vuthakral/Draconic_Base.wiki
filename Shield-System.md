@@ -108,6 +108,8 @@ DRC:AddOverShield_Mul(ent, multiplier, cap)
 
 ### How to toggle invulernability:
 The three arguments of the below function are pretty self explanatory. The entity you want to have the shield become invulnerable on, how long (in seconds), and the material to set their shield to. It will automatically reset when the duration ends.
+
+The base comes with one example invulnerability material to use in case you just need one for testing or etc: `models/vuthakral/shield_invuln_example`
 ```lua
 DRC:SetShieldInvulnerable(ent, time, mat)
 ```
