@@ -11,7 +11,7 @@ Browse to your addon's folder. You must create/save a lua document under the fol
 Below this line, you will find the basic lua required for a bullet profile attachment type.
 <hr>
 
-```
+```lua
 AddCSLuaFile()
 
 ENT.Type = "anim"
@@ -34,7 +34,7 @@ ENT.AttachType = "ammo"
 Below this line is a table you will add to your lua file and tweak to your desired settings. Anything unchanged afterwards or that you don't need can be safely removed.
 <hr>
 
-```
+```lua
 ENT.BulletTable = {
 	Damage = 1,
 	PvPDamageMul = 1,
@@ -140,7 +140,18 @@ ENT.BulletTable = {
 	RecoilDown = 1,
 	RecoilHoriz = 1,
 	ClipSizeMul = 1,
-	ImpactDecal = nil
+	ImpactDecal = nil,
+	BurnDecal = nil,
+	MuzzleFlash = {
+		Dynamic = true,
+		Mask = "effects/flashlight001",
+		FarZ = 500,
+		FOV = 140,
+		Simple = true,
+		Colour = Color(255, 180, 85, 3),
+		Size = 150,
+		LifeTime = 0.5,
+	},
 }
 ```
 <hr>
@@ -173,13 +184,15 @@ ENT.BulletTable = {
 * RecoilDown = `number`
 * RecoilHoriz = `number`
 * ClipSizeMul = `number` | Multiplier for the "size" of a bullet. Can increase/decrease the amount of ammo can/will be loaded into the weapon's current magazine. Intended to be used in tandem with magazine attachments later on when I have time to code them. For example sake: If a weapon has 30 shots and ClipSizeMul is set to 0.5, it will only have 15 rounds. The easiest way to calculate this setting realistically is the find the percentage difference in size from whatever the standard round is you're comparing to the one you're setting up this profile for, and subtract it from 100, giving you the number you need in percentage. E.g. If a round laying flat on its side on a table is (example sake) approx. 1 inch high, and the one you're designing this profile for is 1.2 inches high, this would make it 20% larger than the standard round, meaning ClipSizeMul would need to be set to 0.8, which is 80%. (100 - 20 = 80 -> 80% -> 0.8). It sounds stupid, but it works.
-* ImpactDecal = `any valid decal` | This function runs off of util.Decal, so it can currently only handle premade decals. https://wiki.facepunch.com/gmod/util.Decal contains a list of these.
+* ImpactDecal = `any valid decal`
+* BurnDecal = `any valid decal` -- This is intended for use with decals which fade away.
+* MuzzleFlash table -- Settings are pretty self explanatory, but to make it clear: `Dynamic` is what determines if the muzzle flash for the local player will use a dynamic shadow or not (and the three settings after it). The `Simple` is what determines if the weapon makes the traditional Source muzzle flash you'd expect.
 
 ### Step 4: Adding the bullet bullet profile to your weapon.
 Simply paste this into your weapon, and replace "REPLACE ME" with your lua file's name, e.g. `drc_att_bprofile_specialround`.
 <hr>
 
-```
+```lua
 SWEP.AttachmentTable = {
 	AmmunitionTypes = {"REPLACE ME"}
 }
