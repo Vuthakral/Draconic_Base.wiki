@@ -46,3 +46,4 @@
 - **VoiceSets**: Added ability to define a DSP filter for voices, simply use `["DSP"] = xx`. See https://developer.valvesoftware.com/wiki/Dsp_presets
 - **VoiceSets**: Added ability to override the DSP filter for the given player/entity. Simply set the NWFloat `DRC_VoiceSetDSP` to the desired DSP number. Set to 0 to disable. Usage example: `ent:SetNWFloat("DRC_VoiceSetDSP", 38)`
 - **Debug**: Added debug function `DRC:RenderTrace(<traceinfo> trace, <color> colour, <time> lifetime in seconds)`. Can only be called in singleplayer for serversided elements, to avoid exploitation. Can always be called for clientside elements.
+- **Other**: Added a "Camera (DRC)" SWEP to the "Other" category. It's a smooth camera because I'm sick of the others that break CalcView hooks when left installed. Press R to open camera settings.
