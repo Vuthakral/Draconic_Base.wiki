@@ -7,7 +7,7 @@ _____
 
 ## Clean Paste
 
-```
+```lua
 SWEP.Base			= "draconic_gun_base"
 
 SWEP.HoldType			= "ar2"
@@ -47,7 +47,6 @@ SWEP.PassiveAng = Vector(-15, 25, 0)
 SWEP.SS = 1
 SWEP.BS = 1
 
-SWEP.Primary.NumShots 		= 1
 SWEP.Primary.IronRecoilMul	= 0.5
 SWEP.Primary.Spread			= 3.5
 SWEP.Primary.SpreadDiv		= 100
@@ -124,7 +123,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 * SWEP.FireModes_SwitchSound // The sound which is made when the weapon switches firing modes.
 
 ### Primary Attack
-* SWEP.Primary.NumShots // The number of bullets the weapon will fire every shot
 * SWEP.Primary.Spread // The amount of spread a weapon has. This isn't really in any form of measurable unit.
 * SWEP.Primary.SpreadDiv // The amount the spread is divided by. It goes through more math than just this behind the scenes.
 * SWEP.Primary.Kick // The amount of visual screen kick the weapon gives every time it firs.
@@ -157,7 +155,6 @@ This is the part of the page that tells you what every setting on this hunk of c
 * See this page for reference on how to use the scope system
 
 ### Secondary Attack
-* SWEP.Secondary.NumShots is the number of bullets the weapon will fire every shot
 * SWEP.Secondary.Spread The amount of spread a weapon has. This isn't really in any form of measurable unit.
 * SWEP.Secondary.SpreadDiv The amount the spread is divided by. It goes through more math than just this behind the scenes.
 * SWEP.Secondary.Kick The amount of visual screen kick the weapon gives every time it firs.
@@ -186,5 +183,3 @@ This is the part of the page that tells you what every setting on this hunk of c
 ###  NPC Settings
 
 * SWEP.Weight // NPCs are able to pick up weapons based on the "weight", of the weapon. The higher the number then the more priority it has to an NPC. See the [Half-Life: 2 Weapon Weights page](https://github.com/Vuthakral/Draconic_SWEP_Base/wiki/Half-Life-2-Weapon-Weights) for a list of relative weight numbers. 
-* SWEP.NPCBurstShots // How many shots an NPC using this weapon will fire when the trigger is pulled, on a delay relative to the weapon's RPM.
-* SWEP.NPCLoadingTime // How long of a delay (in seconds) an NPC will have in delay before they can fire the weapon again when SWEP.LoadAfterShot is set to true
