@@ -8,7 +8,7 @@
 - **Weapon Base (Melee)**: Fixed a seriously bad oversight which was causing traces from different weapons performed at the *exact* same time to overwrite one another.
 - **Weapon Base (Melee)**: Added baseline NPC support for melee weapons which causes the weapons to swing when "fired" by an NPC.
 - **Weapon Base (Melee)**: Added setting `SWEP.AIAttack = "Primary"` -- Which swing attack any NPCs/NextBots should use. Options are `Primary`, `Secondary`, and `Lunge`.
-- **Weapon Base**: Fixed a bunch of weirdness with VJ NPCs using Draconic weapons which appeared due to newer VJ updates. (Not playing reload animations, projectiles firing too high, infinite rapid fire).
+- **Weapon Base**: Fixed a bunch of weirdness with VJ NPCs using Draconic weapons which appeared due to newer VJ updates. (Not playing reload animations, projectiles firing too high, infinite rapid fire, projectiles spawning at feet, etc.).
 - **VoiceSets**: Added pain subcall "Death_Falling". Triggers when dying while velocity is greater than 650 & the damage type is not fall damage. (e.g. kill boundaries or death mid-air)
 - **VoiceSets**: Added pain subcall "Death_Splatter". Triggers when dying from damage taken directly from a vehicle (e.g. hit by a car).
 - **VoiceSets**: Added pain subcall "Death_FallDamage". Triggers when dying due to fall damage. (This is specific to the act of taking fall damage, not just while falling.)
