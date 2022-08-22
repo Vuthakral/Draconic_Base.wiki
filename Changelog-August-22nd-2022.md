@@ -12,3 +12,10 @@
 - **VoiceSets**: Added pain subcall "Death_Falling". Triggers when dying while velocity is greater than 650 & the damage type is not fall damage. (e.g. kill boundaries or death mid-air)
 - **VoiceSets**: Added pain subcall "Death_Splatter". Triggers when dying from damage taken directly from a vehicle (e.g. hit by a car).
 - **VoiceSets**: Added pain subcall "Death_FallDamage". Triggers when dying due to fall damage. (This is specific to the act of taking fall damage, not just while falling.)
+
+### Hotfix post-update
+
+- **Weapon Base**: Critical hotfix of issue that I didn't notice in the last update which resulted in gun melees being able to run constantly even after impacting, resulting in basically instakill melee attacks from guns.
+- **VoiceSets**: Added optional death call "Death_Light" for deaths which are caused by damage which is less than 10% of the player's total HP.
+- **VoiceSets**: Added optional death call "Death_Medium" for deaths which are caused by damage which is greater than 10% but less than 25% of the player's total HP.
+- **VoiceSets**: Added optional death call "Death_Major" for deaths which are caused by damage which is greater than 25% of the player's total HP. If this or the two above are unused it will default back to "Death".
