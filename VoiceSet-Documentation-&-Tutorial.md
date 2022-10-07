@@ -52,18 +52,24 @@ local NameThisTableAnything = {
 		["Death"] = {""},
 		["Death_Falling"] = {""},
 		["Death_Splatter"] = {""},
-		["Fire_Minor_Post"] = {""},
+		["Fire_Minor_Post"] = {""}, -- DMG_BURN, DMG_SLOWBURN
 		["Fire_Medium_Post"] = {""},
 		["Fire_Major_Post"] = {""},
 		["Fall_Minor_Post"] = {""},
 		["Fall_Medium_Post"] = {""},
 		["Fall_Major_Post"] = {""},
-		["Shock_Minor_Post"] = {""},
+		["Shock_Minor_Post"] = {""}, -- DMG_SHOCK
 		["Shock_Medium_Post"] = {""},
 		["Shock_Major_Post"] = {""},
-		["Acid_Minor_Post"] = {""},
+		["Acid_Minor_Post"] = {""}, -- DMG_ACID
 		["Acid_Medium_Post"] = {""},
 		["Acid_Major_Post"] = {""},
+		["Rad_Minor_Post"] = {""}, -- Radiation
+		["Rad_Medium_Post"] = {""},
+		["Rad_Major_Post"] = {""},
+		["Plasma_Minor_Post"] = {""}, -- DMG_PLASMA
+		["Plasma_Medium_Post"] = {""},
+		["Plasma_Major_Post"] = {""},
 		["npc_zombie"] = {""},
 	},
 	["Respawn"] = {""},
@@ -111,7 +117,8 @@ DRC:RegisterVoiceSet(NameThisTableAnything)
 ```
 
 **Notes**:
-- You can remove anything from a VoiceSets table if it is unused.
+- You can remove anything from a VoiceSet table if it is unused without worry of anything breaking.
+- `DMG_` specific damage values are not required, and exist solely for developers to be able to add specific reactions instead of just having a generic one.
 - The spotting, damage, and reaction systems support adding unique lines by entity class. This means you can add a value of `["npc_zombie"] = {""}` and the relevant system will pull this information to use this line when the player using your VoiceSet does something with a zombie. In the case of post-kill dialogue, you should prefix the entity's class with `kill_`, as seen in the example above.
 - The `Melee` action requires support from weapon base authors. I can confirm for certain it works with base-game weaponry, and Draconic weapons. If you want to (politely) ask another author to make their weapon base support this system, tell them they just need to have this code where the melee attack occurs: `if Draconic then DRC:SpeakSentence(ply, "Actions", "Melee") end`
 - The **Responses** section is used to make a VoiceSet have an automated response when within earshot of a given entity class emitting a certain sound. This is used to make it so your character can respond to specific world events, interactions, or etc.
