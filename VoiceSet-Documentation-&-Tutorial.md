@@ -5,6 +5,8 @@
 
 # Setting up your own VoiceSet
 ### **[1]** Add your sounds.
+<details><summary><b>Click to expand.</b></summary>
+
 While you can just add sound files directly to the code given in step 2, it is **HIGHLY RECOMMENDED** that you use `sound.Add` to give your audio the proper voice channel, which helps the audio spatial effects. Copy & modify this codeblock below into an autorun script for your addon/server/etc:
 ```lua
 sound.Add({
@@ -16,17 +18,25 @@ sound.Add({
 	sound = { "vo/npc/male01/pain01.wav",
 	"vo/npc/male01/pain04.wav",
 	"vo/npc/male01/ow01.wav",
+	"",
+	"",
+	"",
 	"vo/npc/male01/startle02.wav" }
 })
 ```
 
-This above example will play random Half-Life 2 rebel male pain sounds whenever `vs_yourthing.soundtype` is called. In order to set this up, you can add your sound files in there instead, and change the `name` to what you want to be called. For the sake of making your editing easier, I suggest keeping a good naming convention. For example, in the Half-Life 2 VoiceSet pack these are named in the ways such was `vs_rebelmale.pain_minor`, `vs_rebelmale.respawn`, `vs_rebelmale.greeting`, etc. **IMPORTANT NOTE** These *MUST* be unique! If they are not unique then you will overwrite or have your sound overwitten with another!
+This above example will have a 50/50 chance to play a random Half-Life 2 rebel male pain sound whenever `vs_yourthing.soundtype` is called. In order to set this up, you can add your sound files in there instead, and change the `name` to what you want to be called. For the sake of making your editing easier, I suggest keeping a good naming convention. For example, in the Half-Life 2 VoiceSet pack these are named in the ways such was `vs_rebelmale.pain_minor`, `vs_rebelmale.respawn`, `vs_rebelmale.greeting`, etc. Additionally, the blank entries are used to create a "chance of playing", whenever the sound is picked one of these sounds are picked at random by the server, and if it lands on a `""` entry then it will simply do nothing.
+
+**IMPORTANT NOTE** These *MUST* have a unique name! If they are not unique then you will overwrite or have your sound overwitten with another!
 
 **Notes**:
 - You should ALWAYS use `CHAN_VOICE` for your sounds **EXCEPT** for death sounds. The engine is hard-coded to mute CHAN_VOICE audio if the entity playing the sound is dead. Set death sounds to `CHAN_AUTO`
+</details>
 
 ### **[2]** Set up your VoiceSet.
-Setting up the VoiceSet is the easier part of this whole process. Simply copy this table below into an autorun file, fill in the required bits, and then remove anything your VoiceSet does not need. The command called at the end will register your VoiceSet with the Draconic Base.
+<details><summary><b>Click to expand.</b></summary>
+
+Setting up the VoiceSet is the easier part of this whole process. Simply copy this table below into an autorun file and fill in the required bits. The command called at the end will register your VoiceSet with the Draconic Base. **Read the notes at the bottom for explanation on how everything works**.
 
 ```lua
 local NameThisTableAnything = {
@@ -34,26 +44,59 @@ local NameThisTableAnything = {
 	["Name"] = "Change to your VoiceSet's name.",
 	["Pain"] = {
 		["Minor"] = {""},
+		["Minor_Post"] = {""},
 		["Medium"] = {""},
+		["Medium_Post"] = {""},
 		["Major"] = {""},
+		["Major_Post"] = {""},
 		["Death"] = {""},
+		["Death_Falling"] = {""},
+		["Death_Splatter"] = {""},
+		["Fire_Minor_Post"] = {""},
+		["Fire_Medium_Post"] = {""},
+		["Fire_Major_Post"] = {""},
+		["Fall_Minor_Post"] = {""},
+		["Fall_Medium_Post"] = {""},
+		["Fall_Major_Post"] = {""},
+		["Shock_Minor_Post"] = {""},
+		["Shock_Medium_Post"] = {""},
+		["Shock_Major_Post"] = {""},
+		["Acid_Minor_Post"] = {""},
+		["Acid_Medium_Post"] = {""},
+		["Acid_Major_Post"] = {""},
+		["npc_zombie"] = {""},
 	},
 	["Respawn"] = {""},
-	["Reload"] = {""},
-	["Hello"] = {""},
+	["RequestHelp"] = {""},
 	["MoveIt"] = {""},
+	["Insult"] = {""},
+	["Compliment"] = {""},
+	["Hello"] = {""},
+	["Question"] = {""},
 	["Agree"] = {""},
 	["Disagree"] = {""},
 	["Apologize"] = {""},
-	["Question"] = {""},
-	["RequestHelp"] = {""},
-	["Insult"] = {""},
-	["Compliment"] = {""},
 	["Spotting"] = {
 		["DeadBody"] = {""},
 		["Generic_Enemy"] = {""},
 		["Generic_Friendly"] = {""},
+		["npc_poisonzombie"] = {""},
 	},
+	["Actions"] = {
+		["Reload"] = {""},
+		["Melee"] = {""}, -- See notes below (on github wiki)
+	},
+	["Reactions"] = {
+		["NoAmmo"] = {""}, -- When attempting to fire a gun with an empty magazine
+		["Puke"] = {""}, -- When standing under a barnacle when it dies
+		["kill_postgeneric"] = {""},
+		["kill_npc_zombie"] = {""},
+	},
+	["Responses"] = {
+		["npc_zombie"] = {
+			["npc/zombie/zombie_voice_idle9.wav"] = {""},
+		},
+	}
 	["Taunts"] = {
 		["Cheer"] = {""},
 		["Muscle"] = {""},
@@ -69,6 +112,8 @@ DRC:RegisterVoiceSet(NameThisTableAnything)
 
 **Notes**:
 - You can remove anything from a VoiceSets table if it is unused.
-- If you want to have something be a random chance of not playing, you can simply make the entry a multi-table entry and have one or more of the entries set to `draconic.silence`.
-- The spotting system supports adding unique spot lines by entity class. This means within the "Spotting" section you can add another value of `["npc_headcrab"] = {""}` and the spotting system will pull this information to use this line when the player using your VoiceSet spots a headcrab.
+- The spotting, damage, and reaction systems support adding unique lines by entity class. This means you can add a value of `["npc_zombie"] = {""}` and the relevant system will pull this information to use this line when the player using your VoiceSet does something with a zombie. In the case of post-kill dialogue, you should prefix the entity's class with `kill_`, as seen in the example above.
+- The `Melee` action requires support from weapon base authors. I can confirm for certain it works with base-game weaponry, and Draconic weapons. If you want to (politely) ask another author to make their weapon base support this system, tell them they just need to have this code where the melee attack occurs: `if Draconic then DRC:SpeakSentence(ply, "Actions", "Melee") end`
+- The **Responses** section is used to make a VoiceSet have an automated response when within earshot of a given entity class emitting a certain sound. This is used to make it so your character can respond to specific world events, interactions, or etc.
 - While VoiceSets does not currently support adding custom calls, this will be added in the near future.
+</details>
