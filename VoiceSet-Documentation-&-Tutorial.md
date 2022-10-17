@@ -39,8 +39,8 @@ This above example will have a 50/50 chance to play a random Half-Life 2 rebel m
 Setting up the VoiceSet is the easier part of this whole process. Simply copy this table below into an autorun file and fill in the required bits. The command called at the end will register your VoiceSet with the Draconic Base. **Read the notes at the bottom for explanation on how everything works**.
 
 ```lua
-local NameThisTableAnything = {
-	["ID"] = "SOMETHING_UNIQUE_NO_SPACES_NUMBERS_OR_SPECIAL_CHARACTERS",
+local SOMETHING_UNIQUE_NO_SPACES_NUMBERS_OR_SPECIAL_CHARACTERS = {
+	["ID"] = "SOMETHING_UNIQUE_NO_SPACES_NUMBERS_OR_SPECIAL_CHARACTERS_SAME_AS_TABLE_NAME",
 	["Name"] = "Change to your VoiceSet's name.",
 	["Pain"] = {
 		["Minor"] = {""},
@@ -113,7 +113,7 @@ local NameThisTableAnything = {
 		},
 	},
 }
-DRC:RegisterVoiceSet(NameThisTableAnything)
+DRC:RegisterVoiceSet(SOMETHING_UNIQUE_NO_SPACES_NUMBERS_OR_SPECIAL_CHARACTERS)
 ```
 
 **Notes**:
