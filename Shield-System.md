@@ -2,30 +2,30 @@
 
 ### Example Code paste
 ```lua
-	local shieldtable = {
-		["Regenerating"] = true, -- Should the shield regenerate at all?
-		["RegenDelay"] = 5, -- Delay (in seconds) before the shield will regenerate after taking damage.
-		["RegenAmount"] = 33, -- Amount (per second) which the shield will regenerate
-		["Health"] = 100, -- Total HP of the shield
-		["Effects"] = {
-			["BloodEnum"] = BLOOD_COLOR_RED, -- The colour of blood particles that the entity should make when the shields are down
-			["Impact"] = "", -- Optionally add an effect to any of these
-			["Deplete"] = "",
-			["Recharge"] = "",
-		},
-		["Sounds"] = {
-			["Impact"] = "", -- Optionally add a sound to any of these
-			["Deplete"] = "",
-			["Recharge"] = "",
-		},
-		["Material"] = "models/vuthakral/shield_example",
-		["OverMaterial"] = "models/vuthakral/shield_over_example", -- Overshield material
-		["AlwaysVisible"] = false,
-		["ScaleMax"] = 1.15, -- The scale the shield will reach when taking damage
-		["ScaleMin"] = 1.05, -- The scale the shield will be when idle.
-	}
-		
-	 DRC:SetShieldInfo(ENTITYGOESHERE, true, shieldtable)
+local shieldtable = {
+	["Regenerating"] = true, -- Should the shield regenerate at all?
+	["RegenDelay"] = 5, -- Delay (in seconds) before the shield will regenerate after taking damage.
+	["RegenAmount"] = 33, -- Amount (per second) which the shield will regenerate
+	["Health"] = 100, -- Total HP of the shield
+	["Effects"] = {
+		["BloodEnum"] = BLOOD_COLOR_RED, -- The colour of blood particles that the entity should make when the shields are down
+		["Impact"] = "", -- Optionally add an effect to any of these
+		["Deplete"] = "",
+		["Recharge"] = "",
+	},
+	["Sounds"] = {
+		["Impact"] = "", -- Optionally add a sound to any of these
+		["Deplete"] = "",
+		["Recharge"] = "",
+	},
+	["Material"] = "models/vuthakral/shield_example",
+	["OverMaterial"] = "models/vuthakral/shield_over_example", -- Overshield material
+	["AlwaysVisible"] = false,
+	["ScaleMax"] = 1.15, -- The scale the shield will reach when taking damage
+	["ScaleMin"] = 1.05, -- The scale the shield will be when idle.
+}
+
+DRC:SetShieldInfo(ENTITYGOESHERE, true, shieldtable)
 ```
 DRC:SetShieldInfo(`<ent>` entity, `<true/false>` enabled/disabled, `<table>` shield information)
 
