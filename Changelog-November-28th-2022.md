@@ -2,6 +2,7 @@
 - **Internal**: Added new lua function `DRC:CreateProjectile(class, pos, ang, force, owner, inheritvelocity)`. Simple function to create & launch an entity.  -- Usage example: `local proj = DRC:CreateProjectile("drc_asm4", owner:GetShootPos(), owner:EyeAngles(), 1000, owner, false)`, the final two arguments are optional. (User request)
 - **Internal**: Modified/Fixed how player hand changing works, preventing the Draconic Base from overriding a player back to their model's hands on respawn even while the "disabled" (Red X) selection was active.
 - **Experimental First Person**: Changed how playermodel detection is handled, preventing bones from becoming wacky regardless of playermodel selector used.
+- **Experimental First Person**: Child bones of the spine2 & 4 bones now get scaled as well.
 - **Menu**: Made the "Apply Changes" button taller, as well as some extra vertical padding around it to prevent misclicking from making the mouse re-center onto the model panel. (User request)
 - **Menu**: Moved the formerly easy-to-miss "tools" button to the bottom with a larger button which utilizes an icon.
 - **Menu**: Moved the "Controls" hint button to the right side of the preview window.
