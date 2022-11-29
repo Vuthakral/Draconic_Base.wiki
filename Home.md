@@ -64,7 +64,7 @@ This wiki is *mostly* up-to-date, but some pages I have lost track of or forgott
 
 ### Functionality & Visual Effects
 * drc_Blink
-* drc_Compass
+* [drc_Compass](https://github.com/Vuthakral/Draconic_Base/wiki/drc_Compass-Material-Proxy)
 * drc_HealthBlend
 * drc_LL
 * drc_LL_HitPos
@@ -73,7 +73,7 @@ This wiki is *mostly* up-to-date, but some pages I have lost track of or forgott
 * drc_ScrollHP
 * drc_ScrollHeat
 * drc_ScrollMag
-* drc_RotateMag
+* [drc_RotateMag](https://github.com/Vuthakral/Draconic_Base/wiki/drc_RotateMag-Material-Proxy)
 * drc_CurBloom
 * drc_CurCharge
 * drc_CurHeat
