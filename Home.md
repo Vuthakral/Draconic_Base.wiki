@@ -50,12 +50,18 @@ This wiki is *mostly* up-to-date, but some pages I have lost track of or forgott
 * [Projectile types & what they do](https://github.com/Vuthakral/Draconic_Base/wiki/Projectile-Base:-Types-of-Projectiles)
 </details>
 
-## **Playermodels & Extensions** (Extra animations, VoiceSets, etc)
+## **Draconic Features** (Shields, misc systems, etc)
+<details><summary><b>Click to expand.</b></summary>
+
+* [Draconic Shield System](https://github.com/Vuthakral/Draconic_Base/wiki/Shield-System)
+* Entity interaction system
+</details>
+
+## **Playermodels & Player Extensions** (Extra animations, VoiceSets, etc)
 <details><summary><b>Click to expand.</b></summary>
 
 * How to set up extended playermodel colours
-* How to add weapon swapping animations
-* How to add player turning animations
+* Extended player animations
 * [How to set up a VoiceSet](https://github.com/Vuthakral/Draconic_Base/wiki/VoiceSet-Documentation-&-Tutorial)
 </details>
 
