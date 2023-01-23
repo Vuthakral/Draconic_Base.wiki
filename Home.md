@@ -60,6 +60,7 @@ This wiki is *mostly* up-to-date, but some pages I have lost track of or forgott
 ## **Playermodels & Player Extensions** (Extra animations, VoiceSets, etc)
 <details><summary><b>Click to expand.</b></summary>
 
+* [Draconic Player Registry / Playermodel Extension Values](https://github.com/Vuthakral/Draconic_Base/wiki/Draconic-Playermodel-Registry)
 * How to set up extended playermodel colours
 * Extended player animations
 * [How to set up a VoiceSet](https://github.com/Vuthakral/Draconic_Base/wiki/VoiceSet-Documentation-&-Tutorial)
