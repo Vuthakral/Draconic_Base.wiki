@@ -1,0 +1,4 @@
+- **Weapon Base/Debug**: Fixed an oversight with invert near/far firing sound check, resulting in no sounds due to an error on the server-side.
+- **Projectile Base**: Added an IsValid() check to point projectile types on removal code.
+- **Material Proxies**: Added resultvar2 & 3 support to the `caramell` proxy
+- **Misc**: Base-game crosshair mimic no longer renders when in a vehicle.
