@@ -5,7 +5,7 @@ Currently, this is just used to define a bullet's characteristics to be applied 
 ### Note: While not required, it is highly recommended you consider not just making one of these for every single gun in your pack. You can use one for multiple weapons.
 
 ### Step 1: Create a lua file for the attachment.
-Browse to your addon's folder. You must create/save a lua document under the folder `lua\entities\`. What you name this file is up to you, but for your own convenience sake I would recommend naming it along the lines of `drc_att_bprofile_<yourattnamehere>`. This helps to find what you are looking for when sorting files alphabetically (the standard for the vast majority of file browsers.)
+Browse to your addon's folder. You must create/save a lua document under the folder `lua\entities\`. What you name this file is up to you, but for your own convenience sake I would recommend naming it along the lines of `drc_abp_<yourattnamehere>`. This helps to find what you are looking for when sorting files alphabetically (the standard for the vast majority of file browsers.)
 
 ### Step 2: Paste the basic lua in.
 Below this line, you will find the basic lua required for a bullet profile attachment type.
