@@ -27,7 +27,7 @@ ENT.AdminOnly = false
 ENT.InfoName = "CHANGE TO WHAT YOU WANT TO DISPLAY IN THE ATTACHMENT MENU"
 ENT.InfoDescription = "CHANGE TO THE DESCRIPTION YOU WANT TO DISPLAY IN THE ATTACHMENT MENU WHEN HIGHLIGHTED"
 
-ENT.AttachType = "ammo"
+ENT.Model = "models/Items/item_item_crate.mdl"
 ```
 
 ### Step 3: Add the Bullet Table
