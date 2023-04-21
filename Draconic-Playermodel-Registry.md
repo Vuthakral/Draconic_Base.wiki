@@ -9,6 +9,10 @@ local MyNewPlayermodel = {
 	["Hands"] = "",
 	["Background"] = "path/to/vmt",
 	["Podium"] = {"path/to/model.mdl", Vector(0,0,0)},
+	["DefaultCam"] = {
+		["Pos"] = Vector(80.69, 36.7, 52.02),
+		["Ang"] = Angle(10.278, 203.334, 0),
+	},
 	["VoiceSet"] = "",
 	["Extensions"] = { 
 		["Claws"] = false,
