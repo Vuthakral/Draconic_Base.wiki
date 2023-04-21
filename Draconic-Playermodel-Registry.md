@@ -23,6 +23,7 @@ DRC:RegisterPlayerModel(MyNewPlayermodel)
 To explain each thing here, the "Model" and "Hands" values don't need much explanation. 
 * The `Background` is the image that will be used for the playermodel preview in the Draconic menu. **NOTE**: The background image will always be displayed at a resolution of 590x666, so when making a background image you should crop it at this aspect ratio and then stretch/squish it to a 512x512 (or nearest similar resolution) canvas.
 * The `Podium` subtable is the 3D model which the playermodel preview will be standing upon in the Draconic menu, and the vector is an offset to correct any slight misplacements of the model.
+* `DefaultCam` is the default pos/ang that the camera will be set to when the model is selected/swapped to in the menu.
 * `VoiceSet` -- See [this page](https://github.com/Vuthakral/Draconic_Base/wiki/VoiceSet-Documentation-&-Tutorial). The VoiceSet tied to the playermodel you are adding, use the VoiceSet's ID value. Will only work if the player has "automatic voicesets" enabled.
 * `Extensions` -- This is used to mark base values for addon compatibility with other addons. `Claws` is a default included with the Draconic Base, and is utilized by the built-in "Unarmed" SWEP with the base.
 
