@@ -1,6 +1,6 @@
 The "Bullet Profile" type of the attachment base entity is used to define the characteristic of an ammunition. Such as its damage modifier, how it affects the spread, damages dealt to and from players & NPCs, and how much more or less damage they will do to specified material types.
 
-Currently, this is just used to define a bullet's characteristics to be applied solely to a weapon. Later on it will be integrated as an "ammunition type" to be able to be selected from in an attachment menu.
+The way this works as an "attachment" is that the first one defined in a weapon will be its default, and will always be usable with that weapon regardless of if the player has it unlocked as an attachment or not. Subsequent referenced bprofiles in a weapon will become selectable attachments so long as the player has them.
 
 ### Note: While not required, it is highly recommended you consider not just making one of these for every single gun in your pack. You can use one for multiple weapons.
 
