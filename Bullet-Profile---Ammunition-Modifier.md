@@ -21,7 +21,7 @@ ENT.PrintName 	= "CHANGE TO WHAT YOU WANT YOUR SPAWNICON TO SAY"
 ENT.Author 		= "CHANGE TO YOUR NAME"
 ENT.Category 	= "CHANGE TO YOUR SPAWNMENU ENTITY CATEGORY"
 
-ENT.Spawnable = false
+ENT.Spawnable = true
 ENT.AdminOnly = false
 
 ENT.InfoName = "CHANGE TO WHAT YOU WANT TO DISPLAY IN THE ATTACHMENT MENU"
@@ -152,6 +152,8 @@ ENT.BulletTable = {
 		Size = 150,
 		LifeTime = 0.5,
 	},
+	Callback = function(info)
+	end,
 }
 ```
 <hr>
@@ -187,9 +189,10 @@ ENT.BulletTable = {
 * ImpactDecal = `any valid decal`
 * BurnDecal = `any valid decal` -- This is intended for use with decals which fade away.
 * MuzzleFlash table -- Settings are pretty self explanatory, but to make it clear: `Dynamic` is what determines if the muzzle flash for the local player will use a dynamic shadow or not (and the three settings after it). The `Simple` is what determines if the weapon makes the traditional Source muzzle flash you'd expect.
+* Callback function -- Leave `info` in there, as this is the callback information for the bullet of a weapon. Custom function code which lets you write your own code functionality into the ammo attachment.
 
 ### Step 4: Adding the bullet bullet profile to your weapon.
-Simply paste this into your weapon, and replace "REPLACE ME" with your lua file's name, e.g. `drc_att_bprofile_specialround`.
+Simply paste this into your weapon, and replace "REPLACE ME" with your lua file's name, e.g. `drc_abp_specialround`.
 <hr>
 
 ```lua
