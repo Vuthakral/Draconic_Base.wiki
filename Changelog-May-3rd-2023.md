@@ -1,5 +1,5 @@
 - **Internal**: Added a clientside lua function `DRC:GetHUDScale()`, returns x & y scale values relative to 1920x1080 of 1, i.e. on a user with a game resolution of 2560x1440 will return 1.33, 1.33.
-- **Internal**: New clientside lua function `DRC:GetFOVScale()` -- Similar to `DRC:GetHUDScale()`, returns a value relative to 1 for scaling HUD elements by FOV.
+- **Internal**: New clientside lua function `DRC:GetFOVScale()` -- Similar to `DRC:GetHUDScale()`, returns a value relative to 1 for scaling HUD elements by FOV, relative to 90.
 - **Internal**: Added a clientside check per-tick to remove the Draconic attachment modifying menu if it shouldn't be there. (Fixes issue where it would become stuck if a player dies or is forced off the weapon by external code).
 - **Weapon Base**: Fixed a lua error which could occur when reloading a manually-loaded weapon when dying/despawning the weapon.
 - **Weapon Base/Material Proxies**: Fixed charge effects not updating properly.
