@@ -6,6 +6,7 @@ In your **VMT** file of your object:
 	$normalmapalphaenvmapmask	1
 	$cubemaptint	"[ 1 1 1 ]"
 	$cubemappower	1
+	$cubemapsaturation 1
 	$cubemapmin	0
 	$cubemapmax	1
 	$cubemapldrmul	1
@@ -25,7 +26,8 @@ In your **VMT** file of your object:
 `$normalmapalphaenvmapmask` : Makes the normal map function as a specular mask for Source's phong lighting. If you are using some unique material setup, you can alternatively use the basemap alpha, but generally you should be sticking to normal alpha.
 
 `$cubemaptint` : Draconic Base parameter. Tints the channel of the respective value (xyz -> rgb). (Default: "[ 1 1 1 ]") (Multiplicative.)<br>
-`$cubemappower` : Draconic Base parameter. General scale for the entire effect. Increase either this or individual $cubemaptint channels to high amounts if you need your cubemaps to glow in the dark still, for effects reasons. (Default: 1)<br>
+`$cubemappower` : Draconic Base parameter. General scale for the entire effect. Values above one are not recommended, but can be done. (Default: 1)<br>
+`$cubemapsaturation` : Draconic Base parameter. Scale value that determines how much the world lighting saturates or tints your cubemap. (Default: 1)
 `$cubemapmin` : Draconic Base parameter. Minimum amount the cubemap can be scaled down to. **Changing this value to anything higher than 0 can and will create cubemaps which appear even in pitch black spaces. I advise you do not use this for general objects and only use it when needed for objects with self illumination that is masked.** (Default: 0)<br>
 `$cubemapmax` : Draconic Base parameter. Maximum amount the cubemap can be scaled up to, in light environments. (Default: 1)<br>
 `$cubemapldrmul` : Draconic Base parameter. Multiplier amount for cubemaps in an LDR map. (see below)<br>
