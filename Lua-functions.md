@@ -57,7 +57,7 @@ Returns a .vtf texture of the given player's spray.
 [S/C] : `DRC:AddAmmoType(<table> tbl)`<br>
 Registers an ammo type using the given table format:
 ```
-local batteryammo = {{
+local batteryammo = {
 	Name = "ammo_drc_battery",
 	Text = "Don't give yourself this ammo. It will only break your weapons.",
 	DMG = DMG_BULLET,
@@ -68,7 +68,7 @@ local batteryammo = {{
 	SplashMin = 5,
 	SplashMax = 10,
 	MaxCarry = 100,
-}}
+}
 DRC:AddAmmoType(batteryammo)
 ```
 
