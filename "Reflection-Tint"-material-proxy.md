@@ -14,10 +14,7 @@ In your **VMT** file of your object:
 
 	Proxies
 	{
-		drc_ReflectionTint
-		{
-			resultVar $envmaptint
-		}
+		drc_ReflectionTint{}
 	}
 ```
 
