@@ -19,6 +19,8 @@ In your **VMT** file of your object:
 	}
 ```
 
+**All values can be safely removed from your VMT if unused**
+
 # Parameter explanations:
 `$envmap "env_cubemap"` : The cubemap texture you are applying to your material. Leave as `"env_cubemap"` to use the environment maps used on a map.<br>
 `$envmapfallback <cubemap>` : The static cubemap vtf to use in the event a map does not have any envmaps, or a player has "AMD Accessibility" turned on. If left undefined, it will use the engine default cubemap.<br>
