@@ -41,11 +41,11 @@ local MyTable = {
 DRC:RegisterFootSteps(MyTable)
 ```
 
-**ID**: Something unique, this is used internally to identify your set.
-**Name**: Displayed in the menu.
-**OverrideMode**: When set to 0 your footstep set will not mute default HL2 footsteps.
-**Volumes**: Used to fine-tune the overall volume of a given movement mode. Note that as this is sound level and not volume, a value of 0.5 is **NOT** half.
-**run/walk/crouch/sprint**: The actual containers for your sound entries.
+**ID**: Something unique, this is used internally to identify your set.<br>
+**Name**: Displayed in the menu.<br>
+**OverrideMode**: When set to 0 your footstep set will not mute default HL2 footsteps.<br>
+**Volumes**: Used to fine-tune the overall volume of a given movement mode. Note that as this is sound level and not volume, a value of 0.5 is **NOT** half.<br>
+**run/walk/crouch/sprint**: The actual containers for your sound entries.<br>
 **dirt/grass/default/MAT_WHATEVER**: These are the places your relevant sounds go. Single shorthand words are from Draconic's internal surface property system and are used to save your sanity from needing to define & manage footstep sounds across the broad-stroke material types, but you can define a MAT enum directly to override that specific type.
 
 **Material Subsettings**: The following subsounds exist, to use them just append them to the above context, i.e `grass_jump`.<br>
