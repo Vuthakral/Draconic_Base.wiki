@@ -1,3 +1,6 @@
+- **Internal**: Added sand support for the DynamicParticle function.
+- **Internal**: Converted a bunch of old folder-based entity bases to single lua files now, cutting down on lua file number usage.
+- **Internal**: Removed the long-unused emplacement base from the Draconic Base (to be replaced by something else in the future).
 - **Weapon Base**: Fixed a few things uncaught in the last hotfix relating to NPC weapon usage.
 - **Weapon Base - Melee**: Fixed melee animations in thirdperson defaulting to holdtype animations even with a proper Enum supplied.
 - **Weapon Base - Melee**: Fixed crouch swing animations not inheriting uncrouched if undefined. 
