@@ -1,28 +1,30 @@
 This list goes from newest to old, meaning the first one listed is the newest.
 Version numbers only change when a compatibility update is made. This means hotfixes and general updates will be unversioned.
+Non-hotfix updates have been boldfaced to help them stand out better.
 
+* 12/27/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-27th-2023
 * 12/25/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-25th-2023
 * 12/19&20/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-19th-&-20th-2023
-* 12/15/2023: https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-15th-2023
+* **12/15/2023**: https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-15th-2023
 * 8/30/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-30th-2023
 * 8/23/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-23rd-2023
-* 8/20/2023 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-20th-2023
-* 6/28/2023 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-June-28th-2023
-* 5/17/2023 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-May-17th-2023
+* **8/20/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-20th-2023
+* **6/28/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-June-28th-2023
+* **5/17/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-May-17th-2023
 * 5/3/2023 : (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-May-3rd-2023
-* 4/21/2023 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-April-21st-2023
+* **4/21/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-April-21st-2023
 * 1/26/2023 : (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-January-26th-2023-(Hotfix)
-* 1/22/2023 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-January-22nd-2023
-* 11/28/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-November-28th-2022
-* 11/23/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-November-23rd-2022
-* 10/3/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-October-3rd-2022
-* 8/22/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-22nd-2022
-* 8/13/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-13th-2022
-* 7/27/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-July-27th-2022
-* 6/27/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-June-27th-2022
-* 5/16/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-May-16th-2022
-* 3/14/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-March-14th-2022
-* 2/8/2022 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-February-8th-2022
+* **1/22/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-January-22nd-2023
+* **11/28/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-November-28th-2022
+* **11/23/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-November-23rd-2022
+* **10/3/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-October-3rd-2022
+* **8/22/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-22nd-2022
+* **8/13/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-13th-2022
+* **7/27/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-July-27th-2022
+* **6/27/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-June-27th-2022
+* **5/16/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-May-16th-2022
+* **3/14/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-March-14th-2022
+* **2/8/2022** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-February-8th-2022
 * 1/9/22-2/5/22 : https://github.com/Vuthakral/Draconic_Base/wiki/Hotfixes-&-updates-from-January-9th-to-February-5th
 * [**1.0 -> 1.01**] 1/9/22 : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog:-Jan.-8th,-2022.-(1.0-to-1.01)
 * 9/17/21 (Unversioned) : https://github.com/Vuthakral/Draconic_Base/wiki/September-17th-2021-Changelog
