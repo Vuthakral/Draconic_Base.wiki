@@ -5,7 +5,7 @@ Non-hotfix updates have been boldfaced to help them stand out better.
 * 12/27/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-27th-2023
 * 12/25/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-25th-2023
 * 12/19&20/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-19th-&-20th-2023
-* **12/15/2023**: https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-15th-2023
+* **[1.01 -> 1.02] 12/15/2023**: https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-December-15th-2023
 * 8/30/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-30th-2023
 * 8/23/2023: (Hotfix) https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-23rd-2023
 * **8/20/2023** : https://github.com/Vuthakral/Draconic_Base/wiki/Changelog-August-20th-2023
