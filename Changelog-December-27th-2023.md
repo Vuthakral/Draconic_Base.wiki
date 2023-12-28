@@ -1,0 +1,3 @@
+- **Weapon Base**: Fixed infinite ammo behaviour on shotgun/manually-loaded type guns.
+- **Weapon Base**: Fixed inspect behaviour & oddities in multiplayer.
+- **Weapon Base**: Added `SWEP:DoCustomInspect()` (User Request)
