@@ -1,0 +1,106 @@
+### The update:
+- **Internal**: New clientside function `DRC:LightVolume(entity, attachment, colour, length, width, quality <1-100>)`. Used to create volumetric lights. Due to a limitation on the approach only one can be applied to an entity at a time.
+- **Internal**: All serverside convars no longer archive, as another unidentified addon was maliciously setting things on or off in an attempt to break things for players. I realize this is inconvenient for some players, but understand the reasoning is due to things out of my control. Blame the angry manchildren who hate my content for it merely existing & trying to break it.
+- **Internal**: Added missing MAT Enum `MAT_SLIPPERYSLIME` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_ROCK_LIGHT` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_ROCK_SMALL` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_ROCK_MEDIUM` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_METAL_SMALL` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_METAL_MEDIUM` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_WOOD_SMALL` to material registry.
+- **Internal**: Added missing MAT Enum `MAT_WOOD_MEDIUM` to material registry.
+- **Internal/Debug**: New function `DRC:RenderSphere(origin, radius, colour, lifetime)`. Draws a sphere in 3D space, only works with debug mode enabled.
+- **Internal/Debug**: Added Draconic SWEP poseparameters & states to the left side of the screen, if a DRC weapon is equipped. (Poseparameters only update if defined on the weapon's model.)
+- **Menu**: Added the ability to fullscreen the Draconic Menu. This is still a work in progress and some few elements do not properly align, but nothing that breaks functionality entirely. A heavy rewrite to a lot of the menu is needed that I don't have time to do currently.
+- **Menu**: Added "Playermodel selection icon size" & "Fullscreen selection icon size" to the Client Settings for players to be able to adjust the spawnicon sizes to what best suits them.
+- **Debug/Weapon Base**: Fixed debug crosshair current bloom visualizer.
+- **Debug/Weapon Base**: Fixed aim assist circle visualizer not scaling with FOV.
+- **Weapon Base/Interal**: New function `DRC:RegisterWeaponSkin("Name", "Description", "path/to/material", "path/to/icon")`. Icon is optional, and supports png files.
+- **Weapon Base**: Added weapon camo/skin system. To make a weapon able to apply camos/skins, add this to the weapon's lua: `SWEP.WeaponSkinDefaultMat = "models/yourstuff/weapons/whatever/material"`, or table of materials. This will allow this material to be overridden with another from any registered weapon camos/skins/whatever you want to call them.
+- **Weapon Base**: New field associated with the above note: `SWEP.WeaponSkinSpecialMats = {}`, each entry should be formatted as such: `["models/yourstuff/whatever/skin"] = {"Name", "Description"},`. This allows you to make custom skins/camos for specific weapons.
+- **Weapon Base**: Added `SWEP.WeaponSkinDisallowUniversals = false`, set to true on your weapon to prevent generally-registered weapon skins from becoming appliable to this specific weapon. Mostly added for special gamemode servers/gamemodes that need to restrict weapon camos to WeaponSkinSpecialMats only.
+- **Weapon Base**: `SWEP:DoCustomBulletImpact(hitpos, normal, dmg)` is now `SWEP:DoCustomBulletImpact(hitpos, normal, dmg, hitentity)`.
+- **Weapon Base**: Fixed passive block serverside toggle.
+- **Weapon Base**: Fixed `drc_EmptyMag` poseparameter being incorrectly set to 0 for a brief moment when weapons are being deployed due to a prediction error.
+- **Weapon Base**: Fixed weapon flickering offscreen for a brief moment when being initially deployed in multiplayer.
+- **Weapon Base**: Added ironsight idle support with `ACT_VM_DEPLOYED_IRON_IDLE`, falls back on default idle if not present on a viewmodel.
+- **Weapon Base**: Added empty firing animation support with `ACT_VM_DRYFIRE`.
+- **Weapon Base**: Added ironsight empty firing animation support with `ACT_VM_DEPLOYED_IRON_DRYFIRE`, falls back on default if not present.
+- **Weapon Base**: Added support for firing mode switch animations with the following activities:
+- - **Semi**: `ACT_VM_IFIREMODE` (also fallback for others if undefined)
+- - **Auto**: `ACT_VM_DFIREMODE`
+- - **Burst**: `ACT_VM_DIFIREMODE`
+- **Weapon Base**: Added `SWEP.FireModes_AnimPreventsFiring = false` for SWEP authors to be able to choose if they want the firing mode switch animation to prevent firing the weapon for its duration or not.
+- **Weapon Base**: Added integrated light support to weapons. If a weapon has these enabled they are toggled by pressing the flashlight key while the use key is held.
+- **Weapon Base**: Added `SWEP.IntegratedLight_Enabled = false`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_FOV = 60`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_MaxDist = 800`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_DistScale = 0`. -- To be set to 1 for stuff like lasers.
+- **Weapon Base**: Added `SWEP.IntegratedLight_Texture = "effects/flashlight001"`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_Colour = Color(127, 127, 127, 2)`. R, G, B, Power.
+- **Weapon Base**: Added `SWEP.IntegratedLight_OnSound = "Player.FlashlightOn"`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_OffSounds = "Player.FlashlightOff"`.
+- **Weapon Base**: Added `SWEP.IntegratedLight_ToggleFrac = 0.5`. -- Fraction of the ACT_OBJ_STARTUP sequence length at which the light should turn on.
+- **Weapon Base**: Added `SWEP.IntegratedLight_UseHitPos = false`. -- Makes the light project from the player's view & interpolate in & out from the hitpos, for use with stuff like lasers.
+- **Weapon Base**: Added `SWEP.IntegratedLight_DoVolume = false`. Used to create a "light volume" effect on the integrated light.
+- **Weapon Base**: Added `SWEP.IntegratedLight_VolMaterial = "sprites/glow04_noz"`. If you want or need to use a different light flare for the volume, here you go.
+- **Weapon Base**: Rewrote scripted weapon motions & handling. New solution runs infinitely faster & interpolates a lot smoother, plus fixes a few issues of the old system.
+- **Weapon Base**: Fixed how `SWEP.SprintPos/Ang` was additive to the VMPos/Ang, it is now properly an override.
+- **Weapon Base**: `SWEP.SprintPos/Ang` are now `nil` by default, and will use `SWEP.PassivePos/Ang` if not defined.
+- **Weapon Base**: Minor rewrite to the camera drag system which removes the snapping jank at lower framerates from the previous iteration, as well as adding a lot more control for SWEP authors such as "Stability" and "AngleMul". Stability is an overall dampener on the drag effect, while AngleMul gives developers exact pitch/yaw/roll strength control. All settings for these are listed with their default values below.
+- **Weapon Base**: Added `SWEP.CameraStabilityIdle = 1`, 0.1 - 5.
+- **Weapon Base**: Added `SWEP.CameraStabilityMove = 1`, 0.1 - 5.
+- **Weapon Base**: Added `SWEP.CameraStabilityReload = 0.5`, 0.1 - 5.
+- **Weapon Base**: Added `SWEP.CameraStabilityInspect = 0.25`, 0.1 - 5.
+- **Weapon Base**: Added `SWEP.CameraStabilityMelee = 0.5`, 0.1 - 5.
+- **Weapon Base**: Added `SWEP.CameraAngleMulIdle = Vector(0, 0, 0)`.
+- **Weapon Base**: Added `SWEP.CameraAngleMulMove = Vector(0, 0, 0)`.
+- **Weapon Base**: Added `SWEP.CameraAngleMulReload = Vector(1, 1, 1)`.
+- **Weapon Base**: Added `SWEP.CameraAngleMulInspect = Vector(1, 1, 1)`.
+- **Weapon Base**: Added `SWEP.CameraAngleMulMelee = Vector(1, 1, 1)`.
+- **Weapon Base**: Added `SWEP.CameraAngleMulFiring = nil`, when left as nil this instead pulls from CameraAngleMulIdle.
+- **Weapon Base**: Added `SWEP.DoForwardBlur = false`, set to true to create a rising tunnel-vision like blur effect when firing a weapon which fades out overtime.
+- **Weapon Base**: Added `SWEP.DoRotationBlur = false`, set to true to create a rotated-blur effect when performing a melee attack with the weapon which unwinds & fades out overtime.
+- **Weapon Base**: Added `SWEP.ForwardGainMul = 1`.
+- **Weapon Base**: Added `SWEP.ForwardDecayMul = 1`.
+- **Weapon Base**: Added `SWEP.RotationalGainMul = 1`.
+- **Weapon Base**: Added `SWEP.RotationalDecayMul = 1`.
+- **Weapon Base**: Added `SWEP.NearWallPos` (User request).
+- **Weapon Base**: Added `SWEP.NearWallAng` (User request).
+- **Weapon Base**: Added `SWEP.Primary/Secondary/OC.BloomMul = 1`. 
+- **Weapon Base**: Added `SWEP.Primary/Secondary/OC.BloomMulCrouch = 0.5`. 
+- **Weapon Base**: Added `SWEP.Primary/Secondary/OC.BloomMulADS = 1`(Many many many many many user requests). Be careful with setting these too low or too high, as the weapon may become either a laser pointer or impossible to control. Math is as follows:
+- - **Standing**: <kick math> * BloomMul
+- - **Standing ADS**: <kick math> * (BloomMul * BloomMulADS)
+- - **Crouching**: <kick math> * BloomMulCrouch
+- - **Crouching ADS**: <kick math> * (BloomMulCrouch * BloomMulADS)
+- **Projectile Base**: Removed a debug print I left in by accident.
+- **Projectile Base**: Hooked up `DRC:RenderSphere` for lua explosions on the projectile base to show how large the explosion being made really is.
+- **Shields/Debug**: Added "+X" to display overshields on the debug HUD & debug trace.
+- **Shields**: Fixed "Regenerating" setting not working properly, resulting in all shields being regenerating.
+- **Material Proxies/Experimental First Person**: Fixed jittery camera in EFP when using a playermodel with the FakePSX material proxy.
+- **Material Proxies**: Fixed FakePSX stuttering incorrectly when `host_timescale` was below 1.
+- **Material Proxies**: Added optional `resultvar2` & `resultvar3` support to all colour proxies.
+- **Material Proxies**: Added optional parameters `$drc_colourmin`, `$drc_colourmax`, `$drc_colourmin2`/max2, and `$drc_colourmin3`/max3 to all colour proxies.
+- **Material Proxies**: Added optional parameters `$drc_colourmul`, `$drc_colourmul2`, and `$drc_colourmul3` to all colour proxies.
+- **Material Proxies**: Adjustment to ambient colour method in `ReflectionTint` which produces more accurate luminosity, users and developers may notice a very slight change in their cubemap appearance, but I can confidently say it will be better globally.
+- **Material Proxies**: Fixed oversight in `ReflectionTint` where the viewmodel was supposed to update at 30tps & keep in-sync with the third person weapon lighting. Only the latter previously worked, and was unintentionally using the tickrate of the third person weapon. This has been fixed, as both now share a polling interval.
+- **Material Proxies**: Further optimized `ReflectionTint` material proxies' functionality, cutting down on nearly half the performance cost as the last iteration.
+- - *Profiled*: 
+- - - **Was**: 600 forced ReflectionTint updates per frame @ ~22fps
+- - - **Is now**: 600 forced ReflectionTint updates per frame @ ~48fps.
+- - Profiled on an i5 3570k; 2012 CPU. This improvement may prove even more drastic on a more modern CPU I do not have.
+- - Note: These are "forced updates", i.e. with light polling disabled. Actual performance gain is much more drastic, the actual framerate of the same setup used above with light polling was ~80fps, vs ~100fps with ReflectionTint disabled entirely. The performance impact in large-scale use is closing in on zero.
+- **Footstep Sets**: Fixed an issue where shuffle sounds would play while the player is in a vehicle.
+- **Footstep Sets**: Fixed an issue where leaving "playermodel footsteps" enabled would cause footstep sets to break if the playermodel had extensions but no default footstep set.
+- **Experimental First Person**: Added a slight interpolation to the camera/body position values to make snappy animations less jarring.
+- **Experimental First Person**: Fixed various viewmodel offsets such as "near wall".
+- **Dynamic Particles**: Added snow.
+- **Misc**: Added a bunch of example VMT files for various niche shaders supported by Garry's Mod.
+- **Misc**: Removed print I accidentally left in the Draconic colour toolgun.
+
+-------------
+### Unlogged hotfixes from the days leading up to this update's start:
+- **Internal**: Removed a debug print left in by accident.
+- **Ammo Stations**: Fix typo in ammo station code for battery weapons.
+- **VoiceSets**: Fixed damage sentence functionality after a function was suddenly removed.
