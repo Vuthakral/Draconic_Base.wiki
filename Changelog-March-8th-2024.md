@@ -15,7 +15,7 @@
 - **Menu**: Added "Playermodel selection icon size" & "Fullscreen selection icon size" to the Client Settings for players to be able to adjust the spawnicon sizes to what best suits them.
 - **Debug/Weapon Base**: Fixed debug crosshair current bloom visualizer.
 - **Debug/Weapon Base**: Fixed aim assist circle visualizer not scaling with FOV.
-- **Weapon Base/Interal**: New function `DRC:RegisterWeaponSkin("Name", "Description", "path/to/material", "path/to/icon")`. Icon is optional, and supports png files.
+- **Weapon Base/Interal**: New function `DRC:RegisterWeaponSkin("Name", "Description", "path/to/material" or proxy table (to be added to wiki), "path/to/icon")`. Icon is optional, and supports png files.
 - **Weapon Base**: Added weapon camo/skin system. To make a weapon able to apply camos/skins, add this to the weapon's lua: `SWEP.WeaponSkinDefaultMat = "models/yourstuff/weapons/whatever/material"`, or table of materials. This will allow this material to be overridden with another from any registered weapon camos/skins/whatever you want to call them.
 - **Weapon Base**: New field associated with the above note: `SWEP.WeaponSkinSpecialMats = {}`, each entry should be formatted as such: `["models/yourstuff/whatever/skin"] = {"Name", "Description"},`. This allows you to make custom skins/camos for specific weapons.
 - **Weapon Base**: Added `SWEP.WeaponSkinDisallowUniversals = false`, set to true on your weapon to prevent generally-registered weapon skins from becoming appliable to this specific weapon. Mostly added for special gamemode servers/gamemodes that need to restrict weapon camos to WeaponSkinSpecialMats only.
