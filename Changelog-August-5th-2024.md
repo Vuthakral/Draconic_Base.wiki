@@ -2,6 +2,7 @@
 - **Weapon Base**: Fixed SWEP.HideImpacts
 - **Weapon Base**: Fixed burst fire having zero delay between bursts, which was unintentionally introduced when the firing mode was rewritten internally from a string identifier to an integer identifier.
 - **Weapon Base**: New setting SWEP.FireModes_BurstDelay = <number> -- nil by default. Used to define a specific time of delay between burst fire shots. Number is in seconds. If left undefined the base will try to automatically determine a delay on its own.
+- **Weapon Base**: Fixed firing sounds playing multiple times in burst fire if the sound used was all three shots in one file.
 - **Weapon Base**: New setting SWEP.ManualReloadAutoLoop = true -- Set to false in your SWEP code if you want to have the old behaviour of needing to hold the reload key to load individual rounds.
 - **Weapon Base**: New setting SWEP.LoadAnimationTP = <ACT enum> -- nil by default, if defined it will play an activity on the player/npc using this weapon when a manual load is triggered.
 - **Weapon Base**: New setting SWEP.Primary.ActOverride = <ACT enum> -- nil by default, if defined it will force this weapon to use the given activity as the attack animation. If an activity defined in here is invalid the base will automatically fall back to the stock animation for the weapon's active holdtype.
