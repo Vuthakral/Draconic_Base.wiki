@@ -58,7 +58,7 @@ SWEP.MuzzleResetOnReload = true
 - **Material Proxies**: New parameter for FakePSX: `$psx_cyclemul_swimidle` (default 1)
 - **Material Proxies**: New parameter for FakePSX: `$psx_cyclemul_swimming` (default 1)
 - **Material Proxies**: New parameter for FakePSX: `$psx_cyclemul_swimsprint` (default 1) -- These should only be defined on a single material your model uses. They can be used to tune the speed at which animations cycle, as some non-valvebiped playermodels can be off-sync.
-**Material Proxies**: Added the following parameters to the internal material returns, enabling them for use with advanced weapon camos & the Function matproxies:
+- **Material Proxies**: Added the following parameters to the internal material returns, enabling them for use with advanced weapon camos & the Function matproxies:
 - - `$phongexponentfactor`
 - - `$emissiveblendenabled`
 - - `$emissiveblendtexture`
