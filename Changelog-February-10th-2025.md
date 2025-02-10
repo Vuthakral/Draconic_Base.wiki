@@ -1,0 +1,6 @@
+- **Weapon Base**: Ensure heat dispersion code doesn't bother running if heat is at or below 0% as to not waste processing time.
+- **Weapon Base**: Removed `SWEP:CanPrimaryAttack()` from battery sub-base, inherits from the gun base now. Progression to nullifying battery sub-base. (This also fixes battery weapons not being able to fire when force-disabling sprint passives while sprinting).
+- **Weapon Base**: Removed old redundant defines in `SWEP:CanPrimaryAttack()`
+- **Weapon Base**: Fixed weapons on burst fire mode not being able to be fired while sprinting with force-disabled sprint.
+- **Weapon Base**: Added `SWEP.ManualReloadOnEnter = false` -- when set to true manual/looping reloads will also perform a reload on the `ACT_SHOTGUN_RELOAD_START` sequence.
+- **Weapon Base**: Added `SWEP.ManualReloadOnExit = false` -- when set to true manual/looping reloads will also perform a reload on the `ACT_SHOTGUN_RELOAD_FINISH` sequence.
