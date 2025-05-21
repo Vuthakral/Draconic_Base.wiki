@@ -1,0 +1,20 @@
+- **Internal**: Modified DRC.CalcView.ToScreen check -- Now uses a shot mask which means it goes through grates and other surfaces bullets will pass through. This means Draconic SWEP crosshairs will now properly ignore grates, railings, and etc that bullets will otherwise pass through.
+- **Internal**: New function `DRC:GetPlayerInfo(player, realtime)` -- Written to pull from indexed commonly-accessed values I was otherwise doing individually per system previously. Cutting down on potentially hundreds of calls in singleplayer to multiple thousands of calls per player*tick in multiplayer. Returns a table of player-related information. If realtime is set to true it pulls these values live when needed, otherwise the information is one tick behind.
+- **Internal/Weapon Base**: Rewrote many old systems to take advantage of the above function.
+- **Menu**: Removed `snd_mix_async` from convar lists, as it was removed in a recent patch for 64bit and will likely be removed from main later.
+- **Weapon Base**: Added support for `ACT_LAND` on weapon viewmodels.
+- **Weapon Base**: Added `SWEP.FireModes_SemiIsPredictive = true` -- All semi-automatic & burst weapons now use traditional predictive trigger behaviour. Set to false to disable this (old method). While set to true it makes it so if the user clicks again during a window before the next shot is valid the weapon will automatically know the player is attempting to continuously fire, instead of the old behaviour of having to wait and try to precisely click at just the right time in singleplayer or slower than expected in multiplayer dependent on ping.
+- **Weapon Base**: Added `SWEP.FireModes_BurstIsPredictive = true`
+- **Weapon Base**: Fixed weapon sway & camera sway being stupid at low framerates or if a server was low-tickrate and/or struggling to run. (Also fixes proxy function basetranslate being very slow to update at lower framerates.)
+- **Projectile Base**: Added `ENT.HullSize` & `ENT.HullMaterial`. For projectiles that should use `PhysicsInitSphere`.
+- **Thirdperson**: Rewrote how holdtype & weapon offsets work, the camera no longer strokes out if you face too close to a wall.
+- **Thirdperson**: Rewrote how the trace/camera poles work, they now properly ignore grates, other players, NPCs, and etc.
+- **Thirdperson**: Replace low znear with a hitnormal position offset, preventing ugly zfighting.
+- **Thirdperson**: Disabled vertical axis interpolation because it was more obtrusive than it was helpful.
+- **VoiceSets**: Added `Reactions` -> `kill_Splatter` (running over with a vehicle).
+- **VoiceSets**: Added `Pain` -> `Minor_Shielded`, `Medium_Shielded`, `Major_Shielded`.
+- **VoiceSets**: Added `Breathing` -> `In_Pained`, `Out_Pained`. When defined will override `In` & `Out_Idle` when health is below 10%.
+- **VoiceSets**: Added `Reactions` -> `Shield_Down` & `Shield_Recharging`
+- **Material Proxies**: Added an exception check for "showroom" maps which have only one cubemap to `DRC:CubemapCheck()`. (Maps with only one cubemap defined count as a failure because this is done by map authors traditionally to prevent the engine default cubemap from appearing in their maps while still not actually adding cubemaps.)
+- **Material Proxies**: Went back and *finally* added checks for viewmodels & c_arms for ReflectionTint proxies, so these specific two entities use real-time-updating cubemaps instead of limited interval updates like everything else.
+- **Material Proxies**: Added ReflectionTint subvariant `drc_ReflectionTint_caramell` -- you can guess what this does.
