@@ -1,0 +1,5 @@
+- **Internal/Camouflage**: `DRC:RegisterWeaponSkin(name, desc, mat, icon, isproxy)` is now `DRC:RegisterWeaponSkin(name, desc, mat, icon, isproxy, category)`. The added `category` is a string value for you to define a category your skin should appear under. If undefined this will automatically become "Unorganized".
+- **Internal/Camouflage**: Fixed some ARC9 camos not appearing in the menu.
+- **Internal/Menu**: Added support for ARC9 stickers in place of player sprays in the Draconic Menu. You can either use your spray or pick a sticker, if any are installed.
+- **Menu**: Rewrote camouflage menu system to use collapsible menus with categories for easier-ish navigation.
+- **Menu** Corrected misspelling "camoflauge" -> "camouflage". HOW MANY YEARS HAVE I BEEN SPELLING IT WRONG?
