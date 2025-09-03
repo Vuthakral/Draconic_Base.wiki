@@ -1,0 +1,2 @@
+This was a small patch that came from an opportunity seen to extend functionality when needing to fix a single weapon's custom scripted behaviour.
+- **Weapon Base**: Added `SWEP.FireModes_AutoRPM`, `SWEP.FireModes_BurstRPM`, and `FireModes_SemiRPM`. All nil by default, will only apply if a weapon defines these values.
