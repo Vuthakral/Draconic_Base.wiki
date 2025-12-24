@@ -1,0 +1,39 @@
+- **Internal**: Added missing material definitions:
+- - `MAT_JEEPTIRE`
+- - `MAT_JALOPYTIRE`
+- - `MAT_METAL_BARRELLIGHT_HL`
+- - `MAT_METAL_BARREL_HL`
+- - `MAT_PLASTIC_BARREL_VERYBOUYANT`
+- - `MAT_HAY`
+- **Internal**: Fixed some validity errors.
+- **Internal**: Rewrote aggressive culling as an iterative loop instead of a for loop, which is hundreds (potentially thousands depending on your cpu architecture) of times faster.
+- **Internal**: Doubled minimum aggressive culling distance after realizing I forgot I halved it to test something at some point.
+- **Internal**: Made aggressive culling applicator ignore doors now, to avoid area portal issues.
+- **Internal/Player Customization**: Fixed spray toggle settings, they work again now.
+- **Internal/HUD Elements**: Added `DRC.CalcView.TraceNoProjectiles`, `DRC.CalcView.HitPosNoProjectiles`, and `DRC.CalcView.ToScreenNoProjectiles` for code that needs something like a crosshair position or general local player eyetrace that excludes projectile objects. (This also fixes flickering DRC crosshairs when firing projectile weapons.)
+- **Shields**: The function `DRC:PopShield(player)` is now `DRC:PopShield(player, dodelay)`. The second arg defaults to false to keep backwards compatibility, but set this to true if you want the shield recharge to be delayed after calling this.
+- **Shields**: As a result of modifying internals to make the last note possible, `DRC:ShieldPopEffect(entity)` is now a function.
+- **Thirdperson**: Fixed ViewPunch not being applied in third person.
+- **Thirdperson**: Added a unique sight-specific position interpolation setting which is defaulted to 0.5.
+- **Thirdperson**: Increased maximum position interpolation value from 1 -> 1.99 (at 2 it breaks).
+- **Thirdperson**: Added a shoulder auto-swapper.
+- **Thirdperson/Menu**: Added a button to toggle the shoulder auto-swapper.
+- **Thirdperson/Menu**: Added setting "Hook into ASTW2" which will make Draconic's thirdperson auto-activate for ASTW2 weapons, and attempt to use ASTW2's camera settings within its own framework. (You will need to disable ASTW2's camera from its settings.)
+- **Weapon Base**: Manually loading weapons (i.e. shotguns) which loop automatically can finally be interrupted mid-reload by left clicking.
+- **Weapon Base**: Added FOV scaling for the default crosshair, fixing the issue that the default crosshair would show inaccurate spread when zoomed in/out.
+- **Weapon Base**: Fixed an oversight which was causing firing effects to not render when a weapon is initialized in third person until exiting & re-entering third person.
+- **Weapon Base**: New function<sup>1</sup> `SWEP:GetLeftHand()` (and `SWEP:GetRightHand()`).
+- **Weapon Base**: New function<sup>1</sup> `SWEP:GetAim(trace)` -- Returns the aim vector of the player/NPC using this weapon when `trace` is undefined or false, when `trace` is true it will return trace info of the player/NPC's aim.
+- **Weapon Base**: Some more micro-optimizations.
+- **Weapon Base**: New function<sup>1</sup> `SWEP:GetProjectileClass(stats)`. Arg *MUST* be either `self.PrimaryStats`, `self.SecondaryStarts`, or `self.OCStats`.
+- **Weapon Base**: New function<sup>1</sup> `SWEP:GetProjectileSpeed(stats)`. See above note.
+- **Weapon Base**: Internal rewrite to charging & triggers. This fixes inconsistent behaviours with charging weapons, "dual" charge triggers from breaking the RPM limit, and also introduces a new setting:
+- **Weapon Base**: Added new setting `SWEP.Primary.TriggerMode = 0`, this now enables SWEPs to have a duplex-style trigger mechanism where semi-automatic & burst fire can be triggered by both the pressing down & releasing of your attack key when TriggerMode is set to 1.
+- **Weapon Base - Internal**: Added `SWEP.LastFireMode = 0`, this is updated each time the weapon fires for coders to know what the last shot fired was (primary, secondary, or overcharge).
+- **Weapon Base - Internal**: Added aborts which silences errors that occur when a `muzzle` attachment is not present on the viewmodel for people just trying to make simple weapons from existing c_models in gmod or scripted items/equipment/etc.
+- **Weapon Base - Internal**: Fixed an issue introduced in a previous update to Garry's Mod which made muzzle projected lights be missing textures until a weapon is fired. It is now a fully black texture by default (not visible).
+- **Material Proxies**: Fixed an annoying error that would occur when opening a model view (i.e. playermodel menus) with reflectiontint or scalingrimlight proxies which popped up with the November Garry's Mod update.
+- **Internal/Material Proxies**: Serverside command `drc_reflectionamount` is now `drc_reflections_amount`.
+- **Internal/Material Proxies**: Added serverside command `drc_reflections_badmap`. Do `drc_reflections_badmap 1` while on a map to internally cache a value that this map should use fallback cubemaps because it either lacks built cubemaps or the map author intentionally broke cubemaps because they didn't want to bother adding any to their map.
+
+**<sup>1</sup>** -- Not technically "new functions", they are code which was part of baseline functionality previously which I opted to make into functions to better help people access these things for custom code.
