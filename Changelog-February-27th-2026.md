@@ -22,4 +22,4 @@ end
 - **Thirdperson**: Added parameter for people coding custom systems `["LockPitch"] = true/false`. Will lock the player's world aim to a centered pitch (i.e. a twin-stick shooter setup). False by default for obvious reasons. This will disable if the player's movetype is not MOVETYPE_WALK as to not break ladders/etc.
 - **Thirdperson**: Added parameter for people coding custom systems `["Entity"] = ent`. Will make the camera system based upon a different entity instead of the player. Nil by default for obvious reasons.
 - **Thirdperson**: Added parameter for people coding custom systems `["EntityAngles"] = true/false`. Will lock the camera to the ["Entity"]'s angles. False by default.
-- **Material Proxies**: Added `voice` as a supported input. Pulls an interpolated voice volume value from the player the material is on.
+- **Material Proxies**: Added `voice` as a supported input to `drc_Function`. Pulls an interpolated voice volume value from the player the material is on.
