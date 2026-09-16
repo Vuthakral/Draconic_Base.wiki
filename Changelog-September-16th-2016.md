@@ -1,0 +1,17 @@
+- **Weapon Base**: Fixed constant empty ammo clicking when sprinting or in passive under certain conditions.
+- **Weapon Base**: Fix for weapon muzzle flashes not working in singleplayer after a Garry's Mod update. Don't know why the prediction changed, but they work again now.
+- **Weapon Base**: Optimization fix, weapons with heat enabled which do not alter RPM use precalculated RPM instead of unnoticed legacy code that calculated it every time the weapon fired.
+- **Weapon Base**: Fixed an oversight which caused projectile corrective aiming to apply even while using ADS, which it should not have been doing.
+- **Projectile Base**: Added a fallback for when the projectile is created by a weapon held by a NextBot to look for a `ENT:GetActiveWeapon()` function, as after double checking it looks like most NextBot bases do this when they don't otherwise store a weapon as `ENT.Weapon`.
+- **Projectile Base**: Reworked ancient if elseif nightmare into a table for impact responses.
+- **Projectile Base**: Expanded SuperCombine settings with the following:
+- - `ENT.SuperCombinesCharacters = true`
+- - `ENT.SuperCombinesVehicles = false`
+- - `ENT.SuperCombinesProps = false`
+- **Projectile Base**: Changed `ENT.DetonationDelay` from a default of `1` to `0`.
+- **Projectile Base**: Added `ENT.ShieldResponse = 0`. Set to `1` to make sticky projectiles force-detonate on impact of a shielded target.
+- **Internal**: `DRC:RegisterPlayermodel()` input table now supports `Display` for a "nice name" menu tooltip as well as `Category`. Anything undefined falls back to legacy behaviour of using the name ID for the tooltip & being categorized as "Other".
+- **Internal**: For EMPs set effectdata target to the EMP'ed entity
+- **Menu**: Added support for Garry's Mod's new categories for playermodel menus. Draconic's uses a collapsible category system so you can easily hide a category if you so wanted.
+- **Menu**: Playermodel preview now uses a three point lighting preview setup, enabling phong to work in the preview.
+- **Misc**: Fixed a niche logic case that could cause the noclip trigger to escape noclip use restrictions when certain administration addons are installed.
