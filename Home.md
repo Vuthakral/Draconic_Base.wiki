@@ -4,7 +4,7 @@
 
 __**ALWAYS**__ use the [workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933) when developing an addon or trying to get code for a dedicated server. The github repository can become out of date or home to experimental / test versions at any time with no warning.
 
-This wiki is *mostly* up-to-date, but some pages I have lost track of or forgotten to update overtime. If something isn't clear on here then feel free to [join & ask about it on my Discord server](https://discord.gg/feThY5n8vH), I'm happy to help anyone trying to develop content.
+This wiki is ~~*mostly* up-to-date~~ no longer maintained. I host a proper wiki off of my website under `/draconic`. If something isn't clear on here then feel free to [join & ask about it on my Discord server](https://discord.gg/feThY5n8vH), I'm happy to help anyone trying to develop content.
 
 ## **General**
 * [Server config variables](https://github.com/Vuthakral/Draconic_Base/wiki/Server-configs)
