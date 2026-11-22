@@ -1,0 +1,6 @@
+- **Internal**: Modified the map lump reading lua to now also parse lights.
+- **Internal/Menu**: Added safety nets for possible cases where things may be empty due to base game content modification, avoiding lua errors & menu breakage.
+- **Projectile Base**: Added projectile type `FuseAfterRest`. Fuse timer only begins after the projectile is at rest after being thrown.
+- **Footsteps**: Fixed a fallback for jump_default when it's undefined in a non-run mode, it now appropriately falls back to run's jump_default.
+- **Experimental First Person**: Rewrite to how the clientside player shadows work since a game change broke the previous way I was doing shadow-only drawing.
+- **Misc**: Fixed an error related to `extensions.lua`.
