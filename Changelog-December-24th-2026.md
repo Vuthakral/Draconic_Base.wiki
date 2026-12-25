@@ -1,0 +1,3 @@
+- **Material Proxies**: Rewrite to the FakePSX material proxy's framerate limiter setup to utilize the same code I wrote for the PSXR addon.
+- **Material Proxies**: Added bone-snapping to the FakePSX material proxy from the same method I wrote for PSXR.
+- **Internal**: Optimization fix for a screwup that was causing an ents check every frame.
